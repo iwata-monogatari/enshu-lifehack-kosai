@@ -6,6 +6,7 @@ refresh_current_information.py, preserving canonical tags and shared footer cont
 """
 import json,re
 from pathlib import Path
+from guide_photos import with_guide_photo
 from html import escape,unescape
 from urllib.parse import quote
 from generate_pages import load_content_map
@@ -46,7 +47,7 @@ def write(href,title,lead,body,category='暮らしの便利ガイド',icon='📖
  html+='</div></main><script src="/assets/life-tools.js" defer></script>'+block('footer')+'</body></html>\n'
  if not href.startswith('/discover/'):
   html=add_photo_links(html,href)
- out=ROOT/href.strip('/')/'index.html';out.parent.mkdir(parents=True,exist_ok=True);out.write_text(html,encoding='utf-8',newline='\n')
+ out=ROOT/href.strip('/')/'index.html';out.parent.mkdir(parents=True,exist_ok=True);out.write_text(with_guide_photo(href, html),encoding='utf-8',newline='\n')
  REGISTRY.append(dict(href=href,title=title,category=category,icon=icon,synonyms=synonyms or [],status='published'))
 
 def search_controls(id,label,placeholder,categories):
