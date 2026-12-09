@@ -1,0 +1,292 @@
+# 湖西ライフハック
+
+> 湖西市の手続き・子育て・介護・住まい・観光を目的別に案内。最新の受付期限、必要書類、準備チェックリスト、施設・窓口検索、自治会別の介護相談先を調べられる非公式ナビです。
+
+湖西市の暮らしと手続きを、市の公式情報をもとに整理した民間の案内サイトです。湖西市公式サイトではありません。手続きの最終確認は、各ページに載せた公式ページで行ってください。
+
+運営: 富士ヶ丘サービス株式会社
+
+- サイト: https://kosai.enshu-lifehack.com/
+- 全ページ一覧: https://kosai.enshu-lifehack.com/sitemap.xml
+
+## 暮らしの準備チェックリスト
+
+- [暮らしの準備チェックリスト](https://kosai.enshu-lifehack.com/checklist/): 転居、出産、退職、介護、相続など、状況に合わせて必要な準備を整理します。
+- [妊娠・出産の準備：準備チェック](https://kosai.enshu-lifehack.com/checklist/baby/): 健診、出生届、手当、医療費、保育の相談を時期別に整理します。
+- [身近な方が亡くなったとき：準備チェック](https://kosai.enshu-lifehack.com/checklist/bereavement/): 届出と葬送、その後の保険・年金・税・家の手続きを整理します。
+- [湖西で創業・開業するとき：準備チェック](https://kosai.enshu-lifehack.com/checklist/business/): 物件や設備を契約する前に、許認可・資金・支援条件を確認します。
+- [親の介護が始まりそうなとき：準備チェック](https://kosai.enshu-lifehack.com/checklist/care/): 日常の困りごとから相談・申請・利用費の確認へ進みます。
+- [家・土地を相続したとき：準備チェック](https://kosai.enshu-lifehack.com/checklist/inheritance/): 登記、税、農地、管理、活用を別の手続きとして整理します。
+- [結婚で名前・住所が変わるとき：準備チェック](https://kosai.enshu-lifehack.com/checklist/marriage/): 婚姻届、住所変更、勤務先や金融機関の変更を分けて準備します。
+- [湖西へ転入するとき：準備チェック](https://kosai.enshu-lifehack.com/checklist/moving-in/): 住所だけでなく、水道・ごみ・子どもの手続きを一緒に整理します。
+- [湖西から転出するとき：準備チェック](https://kosai.enshu-lifehack.com/checklist/moving-out/): 停止日と転出先での手続きを分け、請求や申請の行き違いを防ぎます。
+- [退職・働き方が変わるとき：準備チェック](https://kosai.enshu-lifehack.com/checklist/retirement/): 健康保険・年金・税金の手続きを別々に確認します。
+
+## 湖西の観光・歴史・地域情報
+
+- [湖西の観光・歴史・地域情報](https://kosai.enshu-lifehack.com/discover/): 新居・白須賀の宿場、寺社と古代遺跡、豊田佐吉、浜名湖・湖西連峰、食と祭り。湖西を深く知る読み物と、訪問前に役立つ案内を探せます。
+- [新居関所を読む：現存する面番所と今切渡船の歴史](https://kosai.enshu-lifehack.com/discover/arai-sekisho/): 新居関所の見どころは、江戸時代の面番所が残ることと、関所のすぐ前が渡船場だったこと。建物・舟運・女性の通行を重ねて見ると、東海道の交通の仕組みが見えてきます。
+- [新居宿のまち歩き：本陣跡・寄馬跡・秋葉灯籠をつなぐ](https://kosai.enshu-lifehack.com/discover/arai-shuku/): 関所の周辺には、大名の宿泊、人馬の手配、火災への備えを伝える場所が点在します。建物が残る場所と「跡」を区別しながら、宿場を支えた人々の仕事をたどります。
+- [新居の寺社と町の記憶：移転・火防・海の信仰を読む](https://kosai.enshu-lifehack.com/discover/arai-temples/): 新居の寺社の由来には、津波による移転、海上安全、町の祭礼という共通の糸が見えます。関所だけでなく、町を暮らしの場所として歩くための案内です。
+- [知波田・神座を知る：山寺・古墳・地域の信仰](https://kosai.enshu-lifehack.com/discover/chibata/): 湖西北部の大知波・神座では、山の遺跡と平地の集落、湖岸の地域が近接しています。古墳、神社、寺、天然記念物をつなぎ、名所だけでは見えない土地の重なりを読みます。
+- [浜名・内山・中之郷：旧東海道の間にある地域の歴史](https://kosai.enshu-lifehack.com/discover/hamana-uchiyama/): 新居宿と白須賀宿の間にも、街道の休憩所、漁業の信仰、村の行事が残ります。宿場の有名施設を結ぶだけでは見落とす地域の歴史を紹介します。
+- [浜名湖と今切口：汽水の湖が育てる風景と暮らし](https://kosai.enshu-lifehack.com/discover/hamanako-imagire/): 湖西は浜名湖と遠州灘、湖西連峰に囲まれた地域です。浜名湖を一枚の水面として見るだけでなく、海とのつながり、湖岸の違い、漁業と交通の歴史を重ねて読みます。
+- [本興寺の見どころ：茅葺本堂・文晁の絵・白秋の歌碑](https://kosai.enshu-lifehack.com/discover/honkouji/): 鷲津の本興寺は、建築・絵画・庭園・文学を一つの境内でたどれる寺院です。春の桜だけでなく、文化財をどの順で見るかを考えて訪ねたい場所です。
+- [海湖館と新居弁天：体験・釣り・海水浴を分けて計画する](https://kosai.enshu-lifehack.com/discover/kaikokan/): 今切周辺には体験施設、釣り公園、海水浴場が集まります。近くにある施設でも、営業日・料金・利用できる季節が違うため、目的ごとに行き先を選ぶと当日の予定を立てやすくなります。
+- [紀伊国屋資料館：旅籠の間取りから新居宿の旅を想像する](https://kosai.enshu-lifehack.com/discover/kinokuniya/): 紀伊国屋は新居宿で長く旅人を迎えた旅籠です。関所の手続きとは違う、食事・休息・宿泊という旅の生活を知る場所として見ると、東海道の姿が立体的になります。
+- [小松楼の建築を読む：新居の近代とまちづくり交流館](https://kosai.enshu-lifehack.com/discover/komatsuro/): 小松楼は、旅籠から料理屋・芸妓文化へと新居の時間を進めてくれる建物です。壁の色や二階の部屋割りに、商いと娯楽を支えた空間の工夫が残っています。
+- [湖西の祭りを知る：新居の手筒花火と秋の流鏑馬](https://kosai.enshu-lifehack.com/discover/kosai-festivals/): 湖西の祭りは、奉納の花火、湖上での禊、馬に関わる神事など、地域ごとに異なる形を伝えます。見た目の迫力だけでなく、神社と集落の関係を知るための入口です。
+- [湖西の食を知る：うなぎ・しらすから砂糖えんどうまで](https://kosai.enshu-lifehack.com/discover/kosai-food/): 湖西の食材は浜名湖と遠州灘の魚介だけではありません。温暖な地域の畑作や畜産も含めて見ると、観光の食事と日々の食卓がつながります。
+- [湖西窯跡群と横枕古墳：古代のものづくりを知る](https://kosai.enshu-lifehack.com/discover/kosai-kilns/): 湖西のものづくりは、近現代の工場だけが入口ではありません。須恵器を遠方へ届けた窯跡群と、運動公園に保存された横枕古墳から、古代の生産と人の暮らしをたどれます。
+- [湖西連峰の入口選び：梅田と大知波、歴史と眺望の歩き方](https://kosai.enshu-lifehack.com/discover/kosai-mountains/): 湖西連峰は静岡・愛知の県境に連なる山々です。浜名湖の眺望を求めるのか、山寺の遺跡を訪ねるのかで入口を分け、登山道として準備して出かけます。
+- [湖西市の昔の写真・地図の探し方｜鷲津・新居・白須賀・新所原](https://kosai.enshu-lifehack.com/discover/kosai-old-photos/): 鷲津駅や新所原の旧駅舎、新居の渡船場、白須賀の海岸。湖西懐かし写真館と国土地理院の空中写真、図書館の写真帖で、湖西市の昔の景色を場所と年代から探す手順を紹介します。
+- [新居の庭と水辺：中根金作のデザインをまち歩きで見る](https://kosai.enshu-lifehack.com/discover/nakane-gardens/): 関所の周辺には、近現代の造園がつくった風景もあります。新居文化公園と浜名川沿いをたどり、庭園の構成が日々の散歩道へ広がる様子を見てみましょう。
+- [大知波峠廃寺跡：発掘で見えてきた平安時代の山寺](https://kosai.enshu-lifehack.com/discover/ochiba-haiji/): 大知波峠廃寺跡は、寺名を伝える古文書ではなく、建物跡や出土品から姿を探る遺跡です。湖西連峰の山中で、見えている石や平場にどのような意味があるかを読み解きます。
+- [応賀寺と橋本の歴史：仏像・浜名橋・歌枕の地域を歩く](https://kosai.enshu-lifehack.com/discover/ogaji-hashimoto/): 応賀寺の文化財と、浜名橋や橋本に残る寺の由来を読むと、江戸の新居宿より前の交通と信仰が見えてきます。中世の記録と後世の伝承を分けて訪ねます。
+- [豊田佐吉記念館：湖西から始まる織機と発明の歩み](https://kosai.enshu-lifehack.com/discover/sakichi-toyoda/): 豊田佐吉記念館では、自動車より前の織機の発明から、湖西とものづくりの関係を考えられます。生家と展示室を分けて見ると、暮らしの出発点と技術の改良の両方が伝わります。
+- [道の駅潮見坂：遠州灘の景色・足湯・地元の食材](https://kosai.enshu-lifehack.com/discover/shiomizaka/): 道の駅潮見坂は、遠州灘を望みながら休憩し、湖西周辺の食材に触れられる場所です。旧東海道の潮見坂やおんやど白須賀と混同せず、車での入口と施設ごとの時間を確認して訪ねます。
+- [白須賀の学問と文学：夏目甕麿・加納諸平を知る](https://kosai.enshu-lifehack.com/discover/shirasuka-culture/): 白須賀宿は旅人が行き交う場所であると同時に、国学や和歌を学ぶ人を生んだ地域です。父・夏目甕麿と子・加納諸平を分けてたどると、遠州と伊勢・紀州を結ぶ学問の交流が見えてきます。
+- [白須賀宿と潮見坂：津波による移転を地形から知る](https://kosai.enshu-lifehack.com/discover/shirasuka-shuku/): 白須賀は東海道32番目の宿場。坂下の元町と坂上の町を結んで見ると、海の景観だけでなく、災害を受けて暮らしを移した宿場の歴史が見えてきます。
+- [白須賀・境宿の寺社：街道と海を結ぶ信仰の場所](https://kosai.enshu-lifehack.com/discover/shirasuka-temples/): 白須賀の寺社は、宿場の移転だけでなく、海への祈り、学び、地域の物語を伝えています。潮見坂の風景を楽しむ歩き方に、境内や碑を読む視点を加えます。
+- [天浜線で湖西へ：新所原・大森・知波田から地域を知る](https://kosai.enshu-lifehack.com/discover/tenhama/): 天浜線の西側には新所原、アスモ前、大森、知波田の駅があります。列車の旅に山や集落の散策を組み合わせるときは、駅から先の移動と帰りの便を分けて計画します。
+- [トキワマンサクと湖西の名木：花の季節と天然記念物](https://kosai.enshu-lifehack.com/discover/tokiwamansaku/): 神座のトキワマンサクは、庭木の名所というだけでなく、日本の自生地の北限を伝える天然記念物です。新居のマキやケヤキと合わせて、地域の植物を文化財として読む入口を紹介します。
+- [宇津山城跡と妙立寺：浜名湖西岸の戦国史をたどる](https://kosai.enshu-lifehack.com/discover/utsuyama-myoryuji/): 浜名湖へ突き出す宇津山と、吉美の妙立寺は、1568年の徳川家康による遠江進出で結び付く場所です。城跡の地形と寺の移転を通じて、境目の地域だった湖西を読みます。
+
+## 急病・災害・緊急時の連絡先
+
+- [急病・災害・緊急時の連絡先](https://kosai.enshu-lifehack.com/emergency/): 緊急通報、休日夜間の受診、避難情報、災害後の手続きを分けて確認できます。
+
+## 湖西で暮らすことを考える方へ
+
+- [湖西で暮らすことを考える方へ](https://kosai.enshu-lifehack.com/for-moving/): 移住・住み替えの検討から、引っ越し前後の具体的な準備へ進めます。
+
+## 湖西に親・実家がある方へ
+
+- [湖西に親・実家がある方へ](https://kosai.enshu-lifehack.com/for-parents/): 離れて暮らす親の介護、通院、住まい、実家の管理と相続を順に確認するための案内です。
+
+## 湖西に出かける方へ
+
+- [湖西に出かける方へ](https://kosai.enshu-lifehack.com/for-visitors/): 観光、公共施設、公園、移動、急な体調不良の確認先をひとつの入口から探せます。
+
+## 湖西の暮らしガイドを探す
+
+- [湖西の暮らしガイドを探す](https://kosai.enshu-lifehack.com/guides/): 住所・税金・子育て・介護・住まい・防災まで、公開済みの詳細ガイドを横断して探せます。
+
+## hub
+
+- [親・介護・健康](https://kosai.enshu-lifehack.com/hub/care/): 親の様子が気になるとき、介護の申請、受診・健診の相談先を整理。
+- [遊ぶ・学ぶ・施設を使う](https://kosai.enshu-lifehack.com/hub/enjoy/): 図書館、公園、歴史文化、スポーツ。利用条件を調べて出かける。
+- [子育て・学校](https://kosai.enshu-lifehack.com/hub/family/): 妊娠・出産から保育園、学校、放課後の居場所まで。
+- [引っ越し・手続き](https://kosai.enshu-lifehack.com/hub/procedures/): 住所変更、ごみ、水道、証明書。引っ越し前後に必要なことを順に確認。
+- [住まい・相続](https://kosai.enshu-lifehack.com/hub/property/): 空き家、住み替え、相続、お別れの手続きをつなげて確認。
+- [仕事・お金・困りごと](https://kosai.enshu-lifehack.com/hub/trouble/): 税金、働き方、創業、契約や生活の悩み。相談先へ進む。
+
+## 湖西の施設・窓口を探す
+
+- [湖西の施設・窓口を探す](https://kosai.enshu-lifehack.com/kosai-directory/): 行政・福祉、文化・観光、図書館、公園、スポーツ施設の所在地・電話・利用案内を検索できます。
+
+## 湖西市のごみ・暮らしカレンダー｜地区別ごみの日・休日当番医・締切
+
+- [湖西市のごみ・暮らしカレンダー｜地区別ごみの日・休日当番医・締切](https://kosai.enshu-lifehack.com/kurashi-calendar/): 湖西市の地区別のごみの日、休日当番医、給付金や手続きの締切を1ページに。地区を選ぶと公式の収集カレンダーが開き、締切までの残り日数も表示します。
+
+## 🎒 学ぶ・育つ
+
+- [🎒 学ぶ・育つ](https://kosai.enshu-lifehack.com/life/education/): 湖西市の学ぶ・育つに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [放課後の預け先は、対象と申請時期を先に確認する](https://kosai.enshu-lifehack.com/life/education/after-school-club/): 湖西市の学ぶ・育つに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [教育相談は、困りごとを一文で整理してから相談する](https://kosai.enshu-lifehack.com/life/education/educational-consulting/): 湖西市の学ぶ・育つに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [小学校・中学校の情報は、学校一覧・通学区・手続きを分けて見る](https://kosai.enshu-lifehack.com/life/education/elementary-middle-school/): 湖西市の学ぶ・育つに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [就学の不安は、健診・相談・手続きを分けて確認する](https://kosai.enshu-lifehack.com/life/education/school-attendance-support/): 湖西市の学ぶ・育つに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [転校は、住所・通学区・学校手続きをまとめて確認する](https://kosai.enshu-lifehack.com/life/education/school-district-transfer/): 湖西市の学ぶ・育つに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [学校費用の不安は、制度名と相談先を先に確認する](https://kosai.enshu-lifehack.com/life/education/school-expense-support/): 湖西市の学ぶ・育つに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [学校給食は、献立・費用・アレルギーを分けて確認する](https://kosai.enshu-lifehack.com/life/education/school-meals/): 湖西市の学ぶ・育つに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [通学区は、住所と学校情報をセットで確認する](https://kosai.enshu-lifehack.com/life/education/school-zones/): 湖西市の学ぶ・育つに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [学習場所は、開館日・席・利用ルールを先に確認する](https://kosai.enshu-lifehack.com/life/education/study-facilities/): 湖西市の学ぶ・育つに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+
+## ⚠️ もしもの時
+
+- [⚠️ もしもの時](https://kosai.enshu-lifehack.com/life/emergency/): 湖西市のもしもの時に関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [災害にあった後、何から動くか。り災証明書と支援の手続きを順番に整理する。](https://kosai.enshu-lifehack.com/life/emergency/disaster-certificates-procedures/): 湖西市のもしもの時に関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [災害の知らせを取りこぼさないよう、平常時にメール・LINE・アプリで備える。](https://kosai.enshu-lifehack.com/life/emergency/disaster-mail-line/): 湖西市のもしもの時に関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [地震・津波の備えを、今日できることから一つずつ。](https://kosai.enshu-lifehack.com/life/emergency/earthquake/): 湖西市のもしもの時に関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [急な病気やけがで迷ったとき、救急車を呼ぶか今すぐ判断する。](https://kosai.enshu-lifehack.com/life/emergency/emergency-medical/): 湖西市のもしもの時に関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [いざというとき、どこへ避難するかを今のうちに決めておく。](https://kosai.enshu-lifehack.com/life/emergency/evacuation-centers/): 湖西市のもしもの時に関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [「いつ・どこへ逃げるか」を、迷う前に決めておく。](https://kosai.enshu-lifehack.com/life/emergency/evacuation-hazard-map/): 湖西市のもしもの時に関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [火事のとき、急病のとき。まず119番。落ち着いて伝える。](https://kosai.enshu-lifehack.com/life/emergency/fire-ambulance/): 湖西市のもしもの時に関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [自宅と避難先の災害リスクを、ハザードマップで今すぐ確かめる。](https://kosai.enshu-lifehack.com/life/emergency/hazard-maps/): 湖西市のもしもの時に関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [ペットと一緒に逃げる。そのための備えを、災害が来る前に整える。](https://kosai.enshu-lifehack.com/life/emergency/pet-disaster-prevention/): 湖西市のもしもの時に関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [大雨・台風のとき、道路の通行止めと川の水位を今すぐ確かめる。](https://kosai.enshu-lifehack.com/life/emergency/road-river-info/): 湖西市のもしもの時に関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [台風・大雨が近づいたら、警戒レベルで「いつ逃げるか」を先に決めておく。](https://kosai.enshu-lifehack.com/life/emergency/storm-heavy-rain/): 湖西市のもしもの時に関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+
+## 🕊️ 人生の終わり
+
+- [🕊️ 人生の終わり](https://kosai.enshu-lifehack.com/life/end-of-life/): 湖西市の人生の終わりに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [死亡後の手続きは、急ぐ届出と後日の手続きを分ける](https://kosai.enshu-lifehack.com/life/end-of-life/after-death-procedures/): 湖西市の人生の終わりに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [おくやみ手続きは、一覧で見てから家族で分担する](https://kosai.enshu-lifehack.com/life/end-of-life/bereavement-procedures/): 湖西市の人生の終わりに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [家族が亡くなったら、急ぐ届出と後日の手続きを分けて確認する](https://kosai.enshu-lifehack.com/life/end-of-life/bereavement/): 湖西市の人生の終わりに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [お墓・供養は、墓地の場所と必要な届出を分けて確認する](https://kosai.enshu-lifehack.com/life/end-of-life/grave-memorial/): 湖西市の人生の終わりに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [相続後の空き家は、管理・売却・解体の方向性を早めに分ける](https://kosai.enshu-lifehack.com/life/end-of-life/house-became-vacant/): 湖西市の人生の終わりに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [相続は、市の手続きと家族で決めることを分けて進める](https://kosai.enshu-lifehack.com/life/end-of-life/inheritance/): 湖西市の人生の終わりに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [親の家は、名義・管理・片付け・今後の使い方を一つずつ決める](https://kosai.enshu-lifehack.com/life/end-of-life/inherited-house/): 湖西市の人生の終わりに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [相続した家は、使う・貸す・売る・解体するを家族で整理する](https://kosai.enshu-lifehack.com/life/end-of-life/inherited-vacant-house/): 湖西市の人生の終わりに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [年金の手続きは、年金の種類と未支給分を分けて確認する](https://kosai.enshu-lifehack.com/life/end-of-life/pension-inheritance/): 湖西市の人生の終わりに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [固定資産税の相続は、代表者届と納税通知の行き先を先に確認する](https://kosai.enshu-lifehack.com/life/end-of-life/property-tax-inheritance/): 湖西市の人生の終わりに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+
+## 👶 家族が増える
+
+- [👶 家族が増える](https://kosai.enshu-lifehack.com/life/family-grow/): 湖西市の家族が増えるに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [出生や転入のあと、児童手当とこども医療費を申請漏れなく確認する。](https://kosai.enshu-lifehack.com/life/family-grow/child-allowance-medical/): 湖西市の家族が増えるに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [児童手当を、申請忘れも期限切れもなく確実に受け取る。](https://kosai.enshu-lifehack.com/life/family-grow/child-allowance/): 湖西市の家族が増えるに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [子どもの予防接種は、予診票と母子健康手帳をそろえて予約する。](https://kosai.enshu-lifehack.com/life/family-grow/child-vaccination/): 湖西市の家族が増えるに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [赤ちゃんが生まれたら、出生届からまとめて手続きを進める。](https://kosai.enshu-lifehack.com/life/family-grow/childbirth/): 湖西市の家族が増えるに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [子どもの発達が気になったら、相談先と通所支援の入口を先に分ける。](https://kosai.enshu-lifehack.com/life/family-grow/developmental-support/): 湖西市の家族が増えるに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [乳幼児健診の案内を見落とさず、月齢ごとに確認する。](https://kosai.enshu-lifehack.com/life/family-grow/infant-health-check/): 湖西市の家族が増えるに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [婚姻届を出す日と、結婚後に変わる手続きを先に整理する。](https://kosai.enshu-lifehack.com/life/family-grow/marriage/): 湖西市の家族が増えるに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [保育園と一時預かりを、必要なタイミングから確認する。](https://kosai.enshu-lifehack.com/life/family-grow/nursery-childcare/): 湖西市の家族が増えるに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [幼稚園・保育園・こども園を、子どもに合う入口から選ぶ。](https://kosai.enshu-lifehack.com/life/family-grow/nursery-school/): 湖西市の家族が増えるに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [子育てで迷ったら、相談先と使える支援を先に分ける。](https://kosai.enshu-lifehack.com/life/family-grow/parenting-support/): 湖西市の家族が増えるに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [妊娠がわかったら、まず妊娠届を出して母子手帳を受け取る。](https://kosai.enshu-lifehack.com/life/family-grow/pregnancy/): 湖西市の家族が増えるに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [ひとり親家庭の手当・医療費・養育費を、最初に見る順番で整理する。](https://kosai.enshu-lifehack.com/life/family-grow/single-parent-support/): 湖西市の家族が増えるに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+
+## 🏥 健康・医療
+
+- [🏥 健康・医療](https://kosai.enshu-lifehack.com/life/health-medical/): 湖西市の健康・医療に関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [おとなの予防接種は、対象年齢と接種時期を先に確認する](https://kosai.enshu-lifehack.com/life/health-medical/adult-vaccination/): 湖西市の健康・医療に関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [がん検診と支援制度は、対象と時期を分けて確認する](https://kosai.enshu-lifehack.com/life/health-medical/cancer-specific-checkups/): 湖西市の健康・医療に関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [歯科・口の健康は、健診と相談先を分けて確認する](https://kosai.enshu-lifehack.com/life/health-medical/dental-care/): 湖西市の健康・医療に関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [障がい福祉サービスは、支援内容と相談先を先に分ける](https://kosai.enshu-lifehack.com/life/health-medical/disability-services/): 湖西市の健康・医療に関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [障がい者福祉は、支援・相談・助成を分けて確認する](https://kosai.enshu-lifehack.com/life/health-medical/disability-welfare/): 湖西市の健康・医療に関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [医療機関を探すときは、診療時間と相談先を分けて確認する](https://kosai.enshu-lifehack.com/life/health-medical/find-hospitals/): 湖西市の健康・医療に関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [健康診断とがん検診は、受診券と対象条件を先に確認する](https://kosai.enshu-lifehack.com/life/health-medical/health-checkups/): 湖西市の健康・医療に関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [健康づくりは、生活習慣と相談内容を先に整理する](https://kosai.enshu-lifehack.com/life/health-medical/health-promotion/): 湖西市の健康・医療に関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [休日夜間の急患は、まず救急診療所の電話番号を確認する](https://kosai.enshu-lifehack.com/life/health-medical/holiday-night-emergency-care/): 湖西市の健康・医療に関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [こころの相談は、相談窓口と予約方法を先に確認する](https://kosai.enshu-lifehack.com/life/health-medical/mental-health-consulting/): 湖西市の健康・医療に関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [夜間・休日の急患は、まず救急診療所の電話番号を確認する](https://kosai.enshu-lifehack.com/life/health-medical/night-holiday-medical/): 湖西市の健康・医療に関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [予防接種は、対象年齢と接種時期を先に確認する](https://kosai.enshu-lifehack.com/life/health-medical/vaccinations/): 湖西市の健康・医療に関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+
+## 🏠 家・住まい
+
+- [🏠 家・住まい](https://kosai.enshu-lifehack.com/life/housing/): 湖西市の家・住まいに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [家を建てる前に、土地・許可・補助金を先に確認する。](https://kosai.enshu-lifehack.com/life/housing/build-house/): 湖西市の家・住まいに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [家を買う前に、補助金・税金・物件状態を分けて確認する。](https://kosai.enshu-lifehack.com/life/housing/buy-house/): 湖西市の家・住まいに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [親の家の片付けは、ごみ・相続・空き家を分けて進める。](https://kosai.enshu-lifehack.com/life/housing/clean-parents-house/): 湖西市の家・住まいに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [耐震や解体は、制度確認と現地判断を分けて進める。](https://kosai.enshu-lifehack.com/life/housing/earthquake-demolition/): 湖西市の家・住まいに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [市営住宅は、募集条件・収入・必要書類を先に確認する。](https://kosai.enshu-lifehack.com/life/housing/municipal-housing/): 湖西市の家・住まいに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [土地・家屋の税金は、課税内容と手続きを分けて確認する](https://kosai.enshu-lifehack.com/life/housing/property-tax/): 湖西市の家・住まいに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [住まいに困ったら、状況と緊急度を先に分ける](https://kosai.enshu-lifehack.com/life/housing/public-housing-consultation/): 湖西市の家・住まいに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [賃貸探しは、条件・費用・手続きの順に整理する](https://kosai.enshu-lifehack.com/life/housing/rent-house/): 湖西市の家・住まいに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [家を売る前に、税金・権利・現地状態をそろえる](https://kosai.enshu-lifehack.com/life/housing/sell-house/): 湖西市の家・住まいに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [空き家は、管理・税金・今後の使い道を同時に整理する](https://kosai.enshu-lifehack.com/life/housing/vacant-house/): 湖西市の家・住まいに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+
+## 🏡 これから暮らす
+
+- [🏡 これから暮らす](https://kosai.enshu-lifehack.com/life/living-soon/): 湖西市のこれから暮らすに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [湖西で暮らす前に、地図だけでは見えない生活の手触りを確認する。](https://kosai.enshu-lifehack.com/life/living-soon/about-kosai/): 湖西市のこれから暮らすに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [運転免許を返したあとも、湖西で困らずに動ける道を先に整える。](https://kosai.enshu-lifehack.com/life/living-soon/bus-license-return/): 湖西市のこれから暮らすに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [引っ越す前に、候補地が洪水・津波・土砂・地震に強い場所か確かめる。](https://kosai.enshu-lifehack.com/life/living-soon/disaster-risk/): 湖西市のこれから暮らすに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [引っ越しが決まったら、何をいつまでにやるかを順番に整理する。](https://kosai.enshu-lifehack.com/life/living-soon/moving-decided/): 湖西市のこれから暮らすに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [引っ越し先で、子どもがどの小中学校に通うのかを先に確かめる。](https://kosai.enshu-lifehack.com/life/living-soon/school-districts/): 湖西市のこれから暮らすに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [住む地区を決める前に、湖西での移動手段を先に確かめる。](https://kosai.enshu-lifehack.com/life/living-soon/transportation/): 湖西市のこれから暮らすに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [広い家で、安定した仕事があって、子どもをのびのび育てられる暮らしを湖西で考える。](https://kosai.enshu-lifehack.com/life/living-soon/want-to-live/): 湖西市のこれから暮らすに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+
+## 📦 新しい場所へ
+
+- [📦 新しい場所へ](https://kosai.enshu-lifehack.com/life/moving-out/): 湖西市の新しい場所へに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [転出前の片付けは、粗大ごみ・持ち込み・処理不可品を分ける](https://kosai.enshu-lifehack.com/life/moving-out/bulk-garbage-cleaning/): 湖西市の新しい場所へに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [犬の登録変更は、転出先自治体での手続きも見越して確認する](https://kosai.enshu-lifehack.com/life/moving-out/dog-ownership-change/): 湖西市の新しい場所へに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [転出届は、引っ越し先と届出方法を確認してから進める](https://kosai.enshu-lifehack.com/life/moving-out/move-out-notice/): 湖西市の新しい場所へに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [湖西市から引っ越すときは、転出届と暮らしの停止手続きを一緒に確認する](https://kosai.enshu-lifehack.com/life/moving-out/moving-away/): 湖西市の新しい場所へに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [子どもの転出は、学校と園の手続きを別々に確認する](https://kosai.enshu-lifehack.com/life/moving-out/school-nursery-procedures/): 湖西市の新しい場所へに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [水道の中止は、使用をやめる日と精算方法を先に決める](https://kosai.enshu-lifehack.com/life/moving-out/stop-water/): 湖西市の新しい場所へに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+
+## 👵 親のこと
+
+- [👵 親のこと](https://kosai.enshu-lifehack.com/life/parents-care/): 湖西市の親のことに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [親の判断能力が落ちても、財産と契約を守れるように備える。](https://kosai.enshu-lifehack.com/life/parents-care/adult-guardianship/): 湖西市の親のことに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [親の介護認定を、申請から結果通知まで迷わず進める。](https://kosai.enshu-lifehack.com/life/parents-care/care-certification-support-center/): 湖西市の親のことに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [親の介護が急に始まって、何からすればいいか分からないとき。](https://kosai.enshu-lifehack.com/life/parents-care/care-started/): 湖西市の親のことに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [離れて暮らす親が心配。何かあったらと不安なとき、最初の相談先を整理する。](https://kosai.enshu-lifehack.com/life/parents-care/check-parents/): 湖西市の親のことに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [どこに相談すればいいか分からない介護の悩みを、まず一つの窓口に。](https://kosai.enshu-lifehack.com/life/parents-care/community-support-center/): 湖西市の親のことに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [親が認知症かもしれない。抱え込まず、まず相談から始める。](https://kosai.enshu-lifehack.com/life/parents-care/dementia-consultation/): 湖西市の親のことに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [通院や買い物に行きづらくなった親の「足」を、無理なく確保する。](https://kosai.enshu-lifehack.com/life/parents-care/elderly-transportation/): 湖西市の親のことに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [親の介護施設を、種類の違いから落ち着いて選ぶ。](https://kosai.enshu-lifehack.com/life/parents-care/find-nursing-home/): 湖西市の親のことに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [親の介護が始まったら、要介護認定の申請から順番に動く。](https://kosai.enshu-lifehack.com/life/parents-care/long-term-care-insurance/): 湖西市の親のことに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+
+## 🌳 遊ぶ・使う・出かける
+
+- [🌳 遊ぶ・使う・出かける](https://kosai.enshu-lifehack.com/life/play-out/): 湖西市の遊ぶ・使う・出かけるに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [文化施設は、開館日・予約・アクセスを先に確認する](https://kosai.enshu-lifehack.com/life/play-out/cultural-facilities/): 湖西市の遊ぶ・使う・出かけるに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [公共施設は、施設ガイドから目的別に探す](https://kosai.enshu-lifehack.com/life/play-out/facilities-library-parks/): 湖西市の遊ぶ・使う・出かけるに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [公園は、目的・年齢・アクセスで選ぶ](https://kosai.enshu-lifehack.com/life/play-out/find-parks/): 湖西市の遊ぶ・使う・出かけるに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [子どもの遊び場は、年齢・天気・帰りやすさで選ぶ](https://kosai.enshu-lifehack.com/life/play-out/kids-playgrounds/): 湖西市の遊ぶ・使う・出かけるに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [出発前に、駐車場・地図・公共交通を確認する](https://kosai.enshu-lifehack.com/life/play-out/parking-access/): 湖西市の遊ぶ・使う・出かけるに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [公共施設を借りる前に、予約方法と利用条件を確認する](https://kosai.enshu-lifehack.com/life/play-out/rent-public-facilities/): 湖西市の遊ぶ・使う・出かけるに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [スポーツ施設は、予約・料金・持ち物を先に確認する](https://kosai.enshu-lifehack.com/life/play-out/sports-facilities/): 湖西市の遊ぶ・使う・出かけるに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [プールは、営業日・料金・持ち物を先に確認する](https://kosai.enshu-lifehack.com/life/play-out/swimming-pools/): 湖西市の遊ぶ・使う・出かけるに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [図書館へ行く前に、開館日・利用カード・場所を確認する](https://kosai.enshu-lifehack.com/life/play-out/visit-library/): 湖西市の遊ぶ・使う・出かけるに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+
+## 🧭 暮らし始めた
+
+- [🧭 暮らし始めた](https://kosai.enshu-lifehack.com/life/start-living/): 湖西市の暮らし始めたに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [布団・家具・大きなごみを、自分で持ち込むか、取りに来てもらうか決める。](https://kosai.enshu-lifehack.com/life/start-living/bulky-garbage-dropoff/): 湖西市の暮らし始めたに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [提出先に出す証明書を、種類を間違えず最短で受け取る。](https://kosai.enshu-lifehack.com/life/start-living/certificates/): 湖西市の暮らし始めたに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [近くの窓口に行ってから「ここでは扱っていません」を防ぐ。](https://kosai.enshu-lifehack.com/life/start-living/city-hall-branches/): 湖西市の暮らし始めたに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [毎年の狂犬病予防注射を、忘れずに受けて注射済票までそろえる。](https://kosai.enshu-lifehack.com/life/start-living/dog-registration-rabies/): 湖西市の暮らし始めたに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [犬の登録・鑑札の手続きを、出直しなしで一度に済ませる。](https://kosai.enshu-lifehack.com/life/start-living/dog-registration/): 湖西市の暮らし始めたに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [引っ越し先で、ごみを間違えずに出せるようにする。](https://kosai.enshu-lifehack.com/life/start-living/garbage-sorting-calendar/): 湖西市の暮らし始めたに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [引っ越し直後でも、明日のごみを正しく出せるようにする。](https://kosai.enshu-lifehack.com/life/start-living/how-to-garbage/): 湖西市の暮らし始めたに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [引っ越してきた後の手続きを、抜けなく順番どおりに片づける。](https://kosai.enshu-lifehack.com/life/start-living/moved-in/): 湖西市の暮らし始めたに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [引っ越しの住所変更を、転出証明書から順番どおりに片づける。](https://kosai.enshu-lifehack.com/life/start-living/moving-address-change/): 湖西市の暮らし始めたに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [マイナンバーカードを、申請から受け取りまで迷わず進める。](https://kosai.enshu-lifehack.com/life/start-living/mynumber/): 湖西市の暮らし始めたに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [犬や猫がいなくなった。最初の電話を、いますぐ正しい先へ。](https://kosai.enshu-lifehack.com/life/start-living/pets-lost-animals/): 湖西市の暮らし始めたに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [車に頼らない日の移動を、バス・お助け号・電車で乗りこなす。](https://kosai.enshu-lifehack.com/life/start-living/public-transit/): 湖西市の暮らし始めたに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [会社や学校に出す住民票を、急ぎでも確実に手に入れる。](https://kosai.enshu-lifehack.com/life/start-living/resident-registration/): 湖西市の暮らし始めたに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [毎月の水道・下水道、仕組みと払い方を一度で見渡す。](https://kosai.enshu-lifehack.com/life/start-living/water-sewer/): 湖西市の暮らし始めたに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [引っ越し日に水が出ない、を防ぐ。水道の届け出を2営業日前までに。](https://kosai.enshu-lifehack.com/life/start-living/water-start-stop-fees/): 湖西市の暮らし始めたに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+
+## 🧩 困った・相談したい
+
+- [🧩 困った・相談したい](https://kosai.enshu-lifehack.com/life/troubles-consult/): 湖西市の困った・相談したいに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [動物・ペットの困りごと。誰に相談すればよいかを整理する。](https://kosai.enshu-lifehack.com/life/troubles-consult/animal-pet-consultation/): 湖西市の困った・相談したいに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [税金・保険料が払えない。放置せず、差押えの前に相談する。](https://kosai.enshu-lifehack.com/life/troubles-consult/cannot-pay-tax/): 湖西市の困った・相談したいに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [介護で困ったとき、まずどこに相談すればいいかが分かる。](https://kosai.enshu-lifehack.com/life/troubles-consult/care-consultation/): 湖西市の困った・相談したいに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [子どものことで不安なとき、ひとりで抱えず、まず相談先を確認する。](https://kosai.enshu-lifehack.com/life/troubles-consult/child-consultation/): 湖西市の困った・相談したいに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [だまされたかも、契約してしまった。そのときは、早めに相談する。](https://kosai.enshu-lifehack.com/life/troubles-consult/consumer-fraud/): 湖西市の困った・相談したいに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [障害のこと、まず誰に相談すればいいかを整理する。](https://kosai.enshu-lifehack.com/life/troubles-consult/disability-consultation/): 湖西市の困った・相談したいに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [相続した田んぼ・畑をどうすればいいか分からないとき、最初の整理から始める。](https://kosai.enshu-lifehack.com/life/troubles-consult/farmland/): 湖西市の困った・相談したいに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [外国人住民の手続きは、住民登録と相談先を分けて確認する](https://kosai.enshu-lifehack.com/life/troubles-consult/foreign-resident-consultation/): 湖西市の困った・相談したいに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [誰に相談すればいいか分からない悩みを、正しい窓口へつなぐ。](https://kosai.enshu-lifehack.com/life/troubles-consult/legal-general-consultation/): 湖西市の困った・相談したいに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [生活費が足りない。そのつらさ、ひとりで抱えなくて大丈夫です。](https://kosai.enshu-lifehack.com/life/troubles-consult/living-costs-trouble/): 湖西市の困った・相談したいに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [道路の穴・カーブミラー・街路灯の不具合は、どこへ通報すればいいかをはっきりさせる。](https://kosai.enshu-lifehack.com/life/troubles-consult/road-repair-mirror/): 湖西市の困った・相談したいに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [親の家・実家をどうするか迷ったとき、最初の整理から始める。](https://kosai.enshu-lifehack.com/life/troubles-consult/vacant-house-consultation/): 湖西市の困った・相談したいに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [農地の証明は、用途と対象地を先に確認する](https://kosai.enshu-lifehack.com/life/troubles-consult/farmland/certificates/): 湖西市の困った・相談したいに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [農地を別の用途に使いたいとき、まず「何を確認するか」から整理する。](https://kosai.enshu-lifehack.com/life/troubles-consult/farmland/change-use/): 湖西市の困った・相談したいに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [農地を宅地や駐車場に使うとき、許可か届出かを先に見極める。](https://kosai.enshu-lifehack.com/life/troubles-consult/farmland/conversion/): 湖西市の困った・相談したいに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [相続した田んぼ・畑を、まず届出から整理する。](https://kosai.enshu-lifehack.com/life/troubles-consult/farmland/inheritance/): 湖西市の困った・相談したいに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [農振・農用地区域は、土地の場所と目的を先に確認する](https://kosai.enshu-lifehack.com/life/troubles-consult/farmland/noshin-exclusion/): 湖西市の困った・相談したいに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [使っていない農地を売りたい・貸したいとき、まず手続きの順番を整理する。](https://kosai.enshu-lifehack.com/life/troubles-consult/farmland/sell-or-rent/): 湖西市の困った・相談したいに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+
+## 💴 働く・暮らす
+
+- [💴 働く・暮らす](https://kosai.enshu-lifehack.com/life/work-life/): 湖西市の働く・暮らすに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [市税の納付方法は、納付方法と口座振替を分けて確認する](https://kosai.enshu-lifehack.com/life/work-life/city-tax-payment/): 湖西市の働く・暮らすに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [就職・転職活動は、就職支援窓口と求人情報を先に確認する](https://kosai.enshu-lifehack.com/life/work-life/job-change/): 湖西市の働く・暮らすに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [職員採用情報は、募集要項と試験日程を先に確認する](https://kosai.enshu-lifehack.com/life/work-life/job-recruitment/): 湖西市の働く・暮らすに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [軽自動車税の手続きは、排気量と登録先を分けて確認する](https://kosai.enshu-lifehack.com/life/work-life/light-vehicle-tax/): 湖西市の働く・暮らすに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [マイナンバーカードの手続きは、申請窓口と受取予約を先に確認する](https://kosai.enshu-lifehack.com/life/work-life/my-number-card/): 湖西市の働く・暮らすに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [国民健康保険税は、所得割・均等割と減免申請を先に確認する](https://kosai.enshu-lifehack.com/life/work-life/national-health-insurance-tax/): 湖西市の働く・暮らすに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [国民健康保険・年金の手続きは、喪失証明と期限を先に確認する](https://kosai.enshu-lifehack.com/life/work-life/nhk-pension/): 湖西市の働く・暮らすに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [住民税の手続きは、納付方法（普通・特別）と申告を先に確認する](https://kosai.enshu-lifehack.com/life/work-life/resident-tax/): 湖西市の働く・暮らすに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [起業・創業の準備は、相談窓口と支援制度を先に確認する](https://kosai.enshu-lifehack.com/life/work-life/start-business/): 湖西市の働く・暮らすに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [就農の準備は、就農相談と利用可能な農地を先に確認する](https://kosai.enshu-lifehack.com/life/work-life/start-farming/): 湖西市の働く・暮らすに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [補助金の申請は、対象要件と事前申請ルールを先に確認する](https://kosai.enshu-lifehack.com/life/work-life/subsidies/): 湖西市の働く・暮らすに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [証明書の申請は、必要な証明年度と申請方法を先に確認する](https://kosai.enshu-lifehack.com/life/work-life/tax-certificates/): 湖西市の働く・暮らすに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [税金の相談は、担当課と納付猶予制度を先に確認する](https://kosai.enshu-lifehack.com/life/work-life/tax-guide/): 湖西市の働く・暮らすに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+- [税金の手続きは、税目と納付方法を先に確認する](https://kosai.enshu-lifehack.com/life/work-life/tax/): 湖西市の働く・暮らすに関する情報を整理する非公式ナビです。最新・正確な情報は必ず湖西市公式ページで確認してください。
+
+## 質問から探す湖西の暮らし
+
+- [質問から探す湖西の暮らし](https://kosai.enshu-lifehack.com/questions/): 制度名がわからないときも、質問や回答の言葉から手続き・相談先を探せます。
+
+## 利用規約
+
+- [利用規約](https://kosai.enshu-lifehack.com/terms/): 湖西ライフハック(運営: 富士ヶ丘サービス株式会社)の利用規約です。著作権、無断転載・複製の禁止、免責事項を定めています。
