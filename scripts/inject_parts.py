@@ -57,6 +57,15 @@ def main():
             for tracker in re.findall(r'<script\b[^>]*data-fujigaoka-analytics="true"[^>]*></script>', content):
                 if tracker in outside:
                     content = content.replace(tracker, '')
+            if name == 'head-css':
+                # Keep newer page-specific cache keys when the same stylesheets are loaded.
+                old = pattern.search(new_html)
+                if old and re.sub(r'\?v=[\w.-]+', '', old.group()) == re.sub(r'\?v=[\w.-]+', '', f"<!-- PART:{name}:START -->{content}<!-- PART:{name}:END -->"):
+                    old_versions = re.findall(r'\?v=([\w.-]+)', old.group())
+                    versions = re.findall(r'\?v=([\w.-]+)', content)
+                    if len(versions) == len(old_versions) and all(a >= b for a,b in zip(old_versions, versions)):
+                        total_markers[name] += 1
+                        continue
             replacement = "<!-- PART:%s:START -->%s<!-- PART:%s:END -->" % (name, content, name)
             new_html, n = pattern.subn(lambda m: replacement, new_html)
             total_markers[name] += n

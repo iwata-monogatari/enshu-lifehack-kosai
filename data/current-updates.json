@@ -2,81 +2,67 @@
   "checked_at": "2026-11-21",
   "items": [
     {
-      "id": "seasonal-holidays-2026",
-      "title": "2026年のクリスマス催しと年末年始の施設休業",
-      "summary": "12月1日のMooovi浜名湖のリースづくり、12月16日の湖西高校湖風館の飾りづくり、年末年始の施設利用を確認。",
+      "id": "garbage-year-end",
+      "title": "年末年始のごみ収集がない日と持ち込みの予約",
       "paragraphs": [
-        "12月1日（火）は新居町のMooovi浜名湖で、木の実を使うクリスマスリースづくり。熱い道具を使うため制作は保護者向けで、各回の人数に限りがあります。施設の利用受付・当日の参加方法は主催者の案内でご確認ください。",
-        "12月16日（水）19時〜21時、鷲津の湖西高校湖風館で、粘土を使ったクリスマス・お正月飾りづくり。電話申込み制、定員20人、参加費700円（学生以下無料）です。小中学生は保護者同伴。持ち物と申込先は市の案内・広報でご確認ください。",
-        "12月20日（日）9時〜11時、浜名学園なぎさ作業所で正月用の寄せ植え・季節の花苗を販売。数量限定で、売り切れ次第終了です。",
-        "年末年始の施設休業は湖西市の施設別一覧で確認してください。市は、アメニティプラザのプール施設について、清掃・点検のため2026年12月21日〜2027年1月5日を休みと案内しています。プール以外とは利用日が異なります。中央図書館は2026年12月28日〜2027年1月4日、新居図書館は12月29日〜1月5日が休館です。"
+        "2026年12月26日〜27日と12月30日〜2027年1月3日は、ごみ・資源物の収集がありません。この期間はごみステーションを利用できません。地区別の収集カレンダーを確認してください。",
+        "環境センターの通常持込みは月〜金曜（祝日含む）9時〜16時30分。家庭ごみは1回につき100kgまで500円、超過分は10kgごとに50円加算されます。年末年始の施設別休業日は公式カレンダーを確認し、混雑を避けるには12月第3週まで、または1月第3週以降の持込みが案内されています。12月20日・1月17日の第3日曜午前の持込みは事前予約制で、3日前の木曜までに予約が必要です。",
+        "剪定枝・竹・草は環境センターへ持ち込めません。指定日に燃やせるごみとして出すか、笠子廃棄物処分場へ。笠子の通常受付は平日（祝日除く）9時〜11時45分・13時〜16時30分で、家庭から出たものは無料です。"
       ],
       "sources": [
         {
-          "url": "https://boat-kids-park-hamanako.com/hello-world/",
-          "label": "Mooovi浜名湖公式：クリスマスリースづくり（11月23日投稿）"
+          "url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/haikibutsutaisakuka/gyomuannai/2/gomimotikomi/7605.html",
+          "label": "市公式：2026〜2027年の年末年始ごみ案内"
         },
         {
-          "url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/hisho/gyomuannai/3/kouenjigyou/kyouikukouen/14339.html",
-          "label": "湖西市公式：レク楽のひろば 令和8年度日程"
-        },
-        {
-          "url": "https://www.city.kosai.shizuoka.jp/material/files/group/1/2026kosai1115_lib_2.pdf",
-          "label": "湖西市「広報こさい」2026年11月15日号（PDF）"
-        },
-        {
-          "url": "https://hamanagakuen.jp/news/%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B412%E6%9C%8820%E6%97%A5%E6%97%A5%E3%80%8C%E6%AD%A3%E6%9C%88%E7%94%A8%E5%AF%84%E3%81%9B%E6%A4%8D%E3%81%88%E8%B2%A9%E5%A3%B2%E4%BC%9A%E3%80%8D%E9%96%8B%E5%82%AC/",
-          "label": "浜名学園公式：なぎさ作業所の寄せ植え販売会"
-        },
-        {
-          "url": "https://www.city.kosai.shizuoka.jp/shiseijoho/chosha_shisetsuannai/7539.html",
-          "label": "湖西市公式：2026〜2027年の年末年始 施設別業務案内"
+          "url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/haikibutsutaisakuka/gyomuannai/2/1/14395.html",
+          "label": "市公式：令和8年度のA地区・B地区カレンダー"
         }
       ],
       "pages": [
-        "/life/play-out/cultural-facilities/"
+        "/life/start-living/garbage-sorting-calendar/",
+        "/life/start-living/how-to-garbage/",
+        "/life/start-living/bulky-garbage-dropoff/",
+        "/life/moving-out/bulk-garbage-cleaning/"
       ],
       "home": true,
-      "checked_at": "2026-11-25"
+      "summary": "12月26・27日と12月30日〜1月3日は収集がありません。環境センターへの第3日曜の持ち込みは予約制です。",
+      "checked_at": "2026-12-12",
+      "expires": "2027-01-03T23:59:59+09:00",
+      "quick": "年末年始のごみ収集休止日"
     },
     {
-      "id": "certificates-pause",
-      "title": "コンビニ交付は11月24日〜12月7日に停止",
+      "id": "settlement-ending",
+      "title": "定住促進奨励金の受付は12月28日17時15分で終了",
       "paragraphs": [
-        "2026年11月24日（火）〜12月7日（月）は、住民票・印鑑登録証明書・戸籍謄抄本・戸籍の附票・所得課税証明書を含む全証明書のコンビニ交付が停止します。通常の6時30分〜23時という利用時間でも、この期間は取得できません。",
-        "11月24日に市の新システムが稼働し、窓口では手続きに時間がかかる場合があります。停止期間中は、希望する証明書に応じて窓口・郵送・オンライン郵送申請や、対象証明書の電話予約による時間外交付を確認してください。住民票等は市民課053-576-4531、税証明は税務課053-576-4536へ。",
-        "11月24日から住民票の写しなど一部書類の様式も変わります。新様式や郵送・オンラインの手続きは市の案内に掲載されています。"
+        "住もっか「こさい」定住促進奨励金は制度終了が決定しています。経過措置による申請受付の最終期限は2026年12月28日（月）17時15分で、延長はありません。終了に伴う新しい補助制度の創設もないと市が案内しています。",
+        "保存登記または所有権移転から6か月以内という条件に加え、最終期限までに必要書類をすべてそろえる必要があります。年齢・住宅などの対象要件も含め、申請前に企画政策課へ確認してください。移住就業支援補助金とは別の制度です。"
       ],
       "sources": [
         {
-          "url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/shiminka/gyomuannai/6/4/2274.html",
-          "label": "市公式：コンビニ交付の停止と代わりの取得方法"
-        },
-        {
-          "url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/shiminka/gyomuannai/6/20381.html",
-          "label": "市公式：新システム稼働・窓口・申請書様式"
+          "url": "https://www.city.kosai.shizuoka.jp/kosai_saiko/hojoseido/6391.html",
+          "label": "市公式：定住促進奨励金の制度終了・申請要件"
         }
       ],
       "pages": [
-        "/life/start-living/certificates/",
-        "/life/start-living/resident-registration/",
-        "/life/start-living/city-hall-branches/",
-        "/life/start-living/mynumber/",
-        "/life/work-life/my-number-card/",
-        "/life/work-life/tax/",
-        "/life/work-life/tax-certificates/"
+        "/life/living-soon/want-to-live/",
+        "/life/housing/build-house/",
+        "/life/housing/buy-house/",
+        "/life/housing/"
       ],
       "home": true,
-      "summary": "11月24日〜12月7日は全証明書のコンビニ交付が停止。新システム開始直後は窓口で時間がかかる場合があります。",
-      "checked_at": "2026-11-24"
+      "summary": "経過措置の最終申請期限は2026年12月28日（月）17時15分。必要書類をすべてそろえる必要があります。",
+      "checked_at": "2026-12-12",
+      "expires": "2026-12-28T17:15:00+09:00",
+      "quick": "定住促進奨励金は12月28日17時15分まで"
     },
     {
       "id": "nursery-2027",
-      "title": "2027年4月の保育入園：1次募集は11月25日必着",
+      "title": "2027年4月の保育入園、2次受付は1月13日〜20日",
       "paragraphs": [
-        "2027年4月入園の1次受付は2026年10月1日〜11月25日（水）、郵送も締切日必着です。保育幼稚園課の窓口・郵送・電子申請で受け付けます。先着順ではなく利用調整で決まります。",
-        "1次結果は2027年1月13日発送予定。2次受付は同年1月13日〜20日必着、結果発送は2月10日です。1次で保留の場合は原則そのまま2次選考の対象となり、希望園や状況の変更は2次受付期間中に届け出ます。",
-        "LoGoフォームは保育を必要とする書類を画像で添付します。マイナポータルのぴったりサービスは教育・保育給付認定の申請で、保育の必要性が分かる書類の別途提出が必要です。手順を混同せず、公式の入園案内で必要書類を確認してください。園別の受入状況は変動するため、公式の最新表へ進んでください。"
+        "湖西市の認可保育施設の2027年4月入園は、2次募集が2027年1月13日（水）から20日（水）までです。保育幼稚園課の窓口・郵送（締切日必着）・電子申請で受け付けます。",
+        "1次募集は終了し、結果は1月13日発送予定です。1次で保留となった場合は原則そのまま2次選考の対象です。希望園や認定内容の変更、追加書類は2次受付期間に提出してください。2次の結果は2月10日発送予定です。",
+        "申請方法により、保育の必要性を証明する書類の提出方法が異なります。市の入園案内で必要書類と園別の受け入れ状況を確認してください。"
       ],
       "sources": [
         {
@@ -89,8 +75,10 @@
         "/life/family-grow/"
       ],
       "home": true,
-      "summary": "1次受付は11月25日（水）必着。2次は2027年1月13日〜20日。必要書類と園別の受入表は市公式で確認できます。",
-      "checked_at": "2026-11-24"
+      "summary": "1月20日（水）必着です。希望園の変更や追加書類の提出も2次受付期間内に行います。",
+      "checked_at": "2026-12-12",
+      "expires": "2027-01-20T23:59:59+09:00",
+      "quick": "保育入園の2次受付は1月13日〜20日"
     },
     {
       "id": "yearend-office-2026",
@@ -116,35 +104,217 @@
         "/life/end-of-life/bereavement-procedures/"
       ],
       "home": true,
-      "checked_at": "2026-11-24"
+      "checked_at": "2026-12-12",
+      "expires": "2027-01-03T23:59:59+09:00"
     },
     {
-      "id": "settlement-ending",
-      "title": "定住促進奨励金の受付は12月28日17時15分で終了",
+      "id": "library-yearend",
+      "title": "中央図書館と新居図書館は年末年始の休館日が異なります",
       "paragraphs": [
-        "住もっか「こさい」定住促進奨励金は制度終了が決定しています。経過措置による申請受付の最終期限は2026年12月28日（月）17時15分で、延長はありません。終了に伴う新しい補助制度の創設もないと市が案内しています。",
-        "保存登記または所有権移転から6か月以内という条件に加え、最終期限までに必要書類をすべてそろえる必要があります。年齢・住宅などの対象要件も含め、申請前に企画政策課へ確認してください。移住就業支援補助金とは別の制度です。"
+        "中央図書館・西部地域センター図書室・北部多目的センター図書コーナーは2026年12月28日（月）〜2027年1月4日（月）、新居図書館は12月29日（火）〜1月5日（火）が休館です。",
+        "休館中は両館の玄関横のブックポストへ。CD・DVD・付録CD・相互貸借で借りた資料は、開館後にカウンターへ直接返してください。"
       ],
       "sources": [
         {
-          "url": "https://www.city.kosai.shizuoka.jp/kosai_saiko/hojoseido/6391.html",
-          "label": "市公式：定住促進奨励金の制度終了・申請要件"
+          "label": "湖西市立図書館｜年末年始の休館と返却方法",
+          "url": "https://www.lib.kosai.shizuoka.jp/news/4171/"
+        },
+        {
+          "label": "湖西市立図書館｜開館案内・お知らせ",
+          "url": "https://www.lib.kosai.shizuoka.jp/"
+        },
+        {
+          "url": "https://www.iw.licsre-saas.jp/kosai/webopac/index.do",
+          "label": "図書館公式：蔵書検索・予約システム（OPAC）"
         }
       ],
       "pages": [
-        "/life/living-soon/want-to-live/",
-        "/life/housing/build-house/",
-        "/life/housing/buy-house/",
-        "/life/housing/"
+        "/life/play-out/visit-library/",
+        "/life/education/study-facilities/",
+        "/life/play-out/cultural-facilities/"
       ],
       "home": true,
-      "summary": "経過措置の最終申請期限は2026年12月28日（月）17時15分。必要書類をすべてそろえる必要があります。"
+      "summary": "中央図書館は12月28日〜1月4日、新居図書館は12月29日〜1月5日が休館です。",
+      "checked_at": "2026-12-12",
+      "expires": "2027-01-05T23:59:59+09:00"
+    },
+    {
+      "id": "tax-dates",
+      "title": "2027年1月〜3月の市税・国保税の納期限",
+      "paragraphs": [
+        "2026年度の国民健康保険税は、第6期が2027年1月4日（月）、第7期が2月1日（月）、第8期が3月1日（月）、第9期が3月31日（水）です。",
+        "市県民税第4期は2月1日（月）、固定資産税・都市計画税第4期は3月1日（月）です。お手元の納税通知書で税目と期別を確認してください。"
+      ],
+      "sources": [
+        {
+          "url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/zeimuka/gyomuannai/3/2106.html",
+          "label": "市公式：市税の納期限"
+        },
+        {
+          "url": "https://www.city.kosai.shizuoka.jp/material/files/group/5/R8noukiitiran.pdf",
+          "label": "市公式PDF：令和8年度市税等納期限一覧表"
+        }
+      ],
+      "pages": [
+        "/life/work-life/city-tax-payment/",
+        "/life/work-life/light-vehicle-tax/",
+        "/life/work-life/national-health-insurance-tax/",
+        "/life/housing/property-tax/",
+        "/life/work-life/tax/"
+      ],
+      "home": true,
+      "summary": "国保税第6期は1月4日、市県民税第4期と国保税第7期は2月1日が納期限です。",
+      "checked_at": "2026-12-12",
+      "expires": "2027-03-31T23:59:59+09:00"
+    },
+    {
+      "id": "kosai-craft",
+      "home": true,
+      "pages": [
+        "/life/play-out/cultural-facilities/"
+      ],
+      "sources": [
+        {
+          "url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/hisho/gyomuannai/3/kouenjigyou/kyouikukouen/14339.html",
+          "label": "湖西市公式：レク楽のひろば 令和8年度日程"
+        },
+        {
+          "url": "https://www.city.kosai.shizuoka.jp/material/files/group/1/2026kosai1115_lib_2.pdf",
+          "label": "湖西市「広報こさい」2026年11月15日号（PDF）"
+        }
+      ],
+      "title": "12月16日、湖西高校湖風館でクリスマス・お正月クラフト",
+      "summary": "2026年12月16日（水）19時から。申込方法や空き状況は主催者に確認してください。",
+      "paragraphs": [
+        "12月16日（水）19時〜21時、鷲津の湖西高校湖風館で、粘土を使ったクリスマス・お正月飾りづくり。電話申込み制、定員20人、参加費700円（学生以下無料）です。小中学生は保護者同伴。持ち物と申込先は市の案内・広報でご確認ください。"
+      ],
+      "checked_at": "2026-12-12",
+      "expires": "2026-12-16T19:00:00+09:00"
+    },
+    {
+      "id": "nagisa-flowers",
+      "home": true,
+      "pages": [
+        "/life/play-out/cultural-facilities/"
+      ],
+      "sources": [
+        {
+          "url": "https://hamanagakuen.jp/news/%E4%BB%A4%E5%92%8C%EF%BC%98%E5%B9%B412%E6%9C%8820%E6%97%A5%E6%97%A5%E3%80%8C%E6%AD%A3%E6%9C%88%E7%94%A8%E5%AF%84%E3%81%9B%E6%A4%8D%E3%81%88%E8%B2%A9%E5%A3%B2%E4%BC%9A%E3%80%8D%E9%96%8B%E5%82%AC/",
+          "label": "浜名学園公式：なぎさ作業所の寄せ植え販売会"
+        }
+      ],
+      "title": "12月20日、なぎさ作業所でお正月用の寄せ植え販売",
+      "summary": "2026年12月20日（日）9時〜11時。浜名学園なぎさ作業所で、季節の花苗や寄せ植えを販売します。",
+      "paragraphs": [
+        "12月20日（日）9時〜11時、浜名学園なぎさ作業所で正月用の寄せ植え・季節の花苗を販売。数量限定で、売り切れ次第終了です。"
+      ],
+      "checked_at": "2026-12-12",
+      "expires": "2026-12-20T11:00:00+09:00"
+    },
+    {
+      "id": "hamanagawa-solstice-2026",
+      "title": "12月22日正午、浜名川親水公園で冬至の日時計",
+      "summary": "アーチ下のステージで正午に観察。観光協会の鑑賞目安は11時45分〜12時15分頃です。",
+      "paragraphs": [
+        "2026年12月22日（火）、浜名川親水公園のアーチ下のステージで冬至の日時計の見学会が開かれます。正午に光の変化が起き、観光協会は11時45分〜12時15分頃を鑑賞の目安としています。雲や雨で太陽が見えない場合は観察できないことがあります。",
+        "同日に案内されている橋本宿のガイド付きツアーには定員と締切があります。集合時刻や申込状況はツアー案内を確認してください。"
+      ],
+      "sources": [
+        {
+          "url": "https://hamanako-kosai.jp/news-event/13360/",
+          "label": "湖西・新居観光協会：日時計見学会"
+        },
+        {
+          "url": "https://hamanako-kosai.jp/news-event/13666/",
+          "label": "湖西・新居観光協会：橋本宿のガイド付きツアー"
+        }
+      ],
+      "pages": [
+        "/discover/nakane-gardens/"
+      ],
+      "discover": [
+        "nakane-gardens",
+        "ogaji-hashimoto"
+      ],
+      "discover_summary": "12月22日正午、浜名川親水公園で冬至の日時計を観察できます。天候により見えないことがあります。",
+      "home": true,
+      "checked_at": "2026-11-24",
+      "expires": "2026-12-22T12:15:00+09:00"
+    },
+    {
+      "id": "arai-exhibition",
+      "title": "新居関所史料館：11月28日から「写真でみる新居の近現代」",
+      "pages": [
+        "/life/play-out/cultural-facilities/"
+      ],
+      "summary": "11月28日〜12月25日。明治から平成にかけての新居の写真を展示します。",
+      "paragraphs": [
+        "開館50周年の第3弾「写真でみる新居の近現代」は2026年11月28日（土）〜12月25日（金）です。前回の「古記録からたどる新居の歴史」は11月23日に終了しました。",
+        "開館は9時〜16時30分、月曜休館。入館料は大人400円、小中学生150円。旅籠紀伊国屋資料館との共通券は大人500円、小中学生200円です。"
+      ],
+      "sources": [
+        {
+          "label": "新居関所史料館企画展情報",
+          "url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/kanko/spot/araisekiato/11459.html"
+        }
+      ],
+      "home": true,
+      "discover": [
+        "arai-sekisho"
+      ],
+      "discover_summary": "新居関所史料館の「写真でみる新居の近現代」は2026年12月25日まで。月曜日は休館です。",
+      "checked_at": "2026-12-12",
+      "expires": "2026-12-25T16:30:00+09:00"
+    },
+    {
+      "id": "pool-yearend",
+      "title": "アメニティプラザ：年末年始のプール休止",
+      "pages": [
+        "/life/play-out/swimming-pools/",
+        "/life/play-out/sports-facilities/"
+      ],
+      "summary": "プールは2026年12月21日〜2027年1月5日、清掃・点検のため休止。",
+      "paragraphs": [
+        "市の2026〜2027年末年始業務案内では、プール施設は清掃・点検のため2026年12月21日（月）〜2027年1月5日（火）休止とされています。施設内の他設備の営業日とは区別して確認してください。"
+      ],
+      "sources": [
+        {
+          "label": "年末年始の業務案内",
+          "url": "https://www.city.kosai.shizuoka.jp/shiseijoho/chosha_shisetsuannai/7539.html"
+        }
+      ],
+      "home": true,
+      "checked_at": "2026-12-12",
+      "expires": "2027-01-05T23:59:59+09:00"
+    },
+    {
+      "id": "health-checks",
+      "title": "健診の通常期間は終了、一部医療機関は1月16日まで",
+      "paragraphs": [
+        "2026年度の市の健診・検診の通常実施期間は4月20日〜10月31日で終了しています。一部の医療機関は2027年1月16日まで実施します。希望する検診が今も受けられるか、対象年齢・受診券・予約の要否とあわせて各医療機関へ確認してください。"
+      ],
+      "sources": [
+        {
+          "url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/kenkozoshinka/gyomuannai/4/16015.html",
+          "label": "市公式：令和8年度の健診・検診期間と医療機関一覧"
+        }
+      ],
+      "pages": [
+        "/life/health-medical/health-checkups/",
+        "/life/health-medical/cancer-specific-checkups/",
+        "/life/health-medical/dental-care/",
+        "/life/health-medical/"
+      ],
+      "home": true,
+      "summary": "通常期間は終了しました。一部の医療機関では2027年1月16日まで実施します。検診の種類や予約の要否を受診先に確認してください。",
+      "checked_at": "2026-12-12",
+      "expires": "2027-01-16T23:59:59+09:00"
     },
     {
       "id": "hours-2027",
-      "title": "市役所などの窓口時間は2027年2月から変更予定",
+      "title": "市役所などの窓口は2027年2月から9時〜16時を試行",
       "paragraphs": [
-        "2026年11月21日現在の市役所の通常開庁時間は平日8時30分〜17時15分です。2027年2月1日（月）から9時〜16時への短縮を試行し、4月1日（木）から本格実施予定です。現在すでに9時開始になったわけではありません。",
+        "湖西市は2027年2月1日（月）から、対象窓口の開庁時間を平日8時30分〜17時15分から9時〜16時に変更し、4月1日から本格実施する予定です。",
         "対象は市役所、健康福祉センター、新居支所、西部市民サービスセンターです。電話対応は従来どおり8時30分〜17時15分と案内されています。個別業務・夜間休日窓口の取扱いは担当課へ確認してください。"
       ],
       "sources": [
@@ -163,35 +333,9 @@
         "/life/housing/public-housing-consultation/"
       ],
       "home": true,
-      "summary": "現在は通常8時30分〜17時15分。2027年2月1日から9時〜16時を試行予定です。対象施設と電話対応時間を確認できます。"
-    },
-    {
-      "id": "garbage-year-end",
-      "title": "年末年始のごみ収集・持込みを確認",
-      "paragraphs": [
-        "2026年12月26日〜27日と12月30日〜2027年1月3日は、ごみ・資源物の収集がありません。この期間はごみステーションを利用できません。地区別の収集カレンダーを確認してください。",
-        "環境センターの通常持込みは月〜金曜（祝日含む）9時〜16時30分。家庭ごみは1回につき100kgまで500円、超過分は10kgごとに50円加算されます。年末年始の施設別休業日は公式カレンダーを確認し、混雑を避けるには12月第3週まで、または1月第3週以降の持込みが案内されています。12月20日・1月17日の第3日曜午前の持込みは事前予約制で、3日前の木曜までに予約が必要です。",
-        "剪定枝・竹・草は環境センターへ持ち込めません。指定日に燃やせるごみとして出すか、笠子廃棄物処分場へ。笠子の通常受付は平日（祝日除く）9時〜11時45分・13時〜16時30分で、家庭から出たものは無料です。"
-      ],
-      "sources": [
-        {
-          "url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/haikibutsutaisakuka/gyomuannai/2/gomimotikomi/7605.html",
-          "label": "市公式：2026〜2027年の年末年始ごみ案内"
-        },
-        {
-          "url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/haikibutsutaisakuka/gyomuannai/2/1/14395.html",
-          "label": "市公式：令和8年度のA地区・B地区カレンダー"
-        }
-      ],
-      "pages": [
-        "/life/start-living/garbage-sorting-calendar/",
-        "/life/start-living/how-to-garbage/",
-        "/life/start-living/bulky-garbage-dropoff/",
-        "/life/moving-out/bulk-garbage-cleaning/"
-      ],
-      "home": true,
-      "summary": "12月26日〜27日、12月30日〜1月3日は収集なし。環境センターの持込み料金と予約日も確認できます。",
-      "checked_at": "2026-11-24"
+      "summary": "対象は市役所、健康福祉センター、新居支所、西部市民サービスセンター。電話の受付時間は変わりません。",
+      "checked_at": "2026-12-12",
+      "expires": "2027-03-31T23:59:59+09:00"
     },
     {
       "id": "sports-pause",
@@ -214,8 +358,9 @@
         "/life/play-out/sports-facilities/",
         "/life/play-out/"
       ],
-      "home": true,
-      "summary": "体育室は当面休止、トレーニング室・卓球室は利用可能。施設全体の休館とは異なります。"
+      "home": false,
+      "summary": "体育室は当面休止、トレーニング室・卓球室は利用可能。施設全体の休館とは異なります。",
+      "checked_at": "2026-12-12"
     },
     {
       "id": "school-meals",
@@ -234,57 +379,9 @@
         "/life/education/school-meals/",
         "/life/education/"
       ],
-      "home": true,
-      "summary": "2026年度は市立小中学校とも給食費が無償。月を通して給食を停止する世帯向けの給付も案内されています。"
-    },
-    {
-      "id": "health-checks",
-      "title": "健診の通常期間は終了、一部医療機関は1月16日まで",
-      "paragraphs": [
-        "2026年度の市の健診・検診の通常実施期間は4月20日〜10月31日で終了しています。一部の医療機関は2027年1月16日まで実施します。希望する検診が今も受けられるか、対象年齢・受診券・予約の要否とあわせて各医療機関へ確認してください。",
-        "胸部レントゲンのみの巡回バス検診は2026年11月30日までの日程が案内されています。予約は不要ですが、実施日と会場を公式の日程表で確認してください。"
-      ],
-      "sources": [
-        {
-          "url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/kenkozoshinka/gyomuannai/4/16015.html",
-          "label": "市公式：令和8年度の健診・検診期間と医療機関一覧"
-        }
-      ],
-      "pages": [
-        "/life/health-medical/health-checkups/",
-        "/life/health-medical/cancer-specific-checkups/",
-        "/life/health-medical/dental-care/",
-        "/life/health-medical/"
-      ],
-      "home": true,
-      "summary": "通常期間は2026年10月31日で終了。一部医療機関は2027年1月16日まで、胸部巡回バスは11月30日までの案内があります。"
-    },
-    {
-      "id": "tax-dates",
-      "title": "11月30日は固定資産税3期・国保税5期の納期限",
-      "paragraphs": [
-        "2026年度の固定資産税・都市計画税第3期と国民健康保険税第5期の納期限は2026年11月30日（月）です。国保税第6期は2027年1月4日、市県民税第4期と国保税第7期は2月1日です。ご自身の納税通知書の税目・期別を確認してください。",
-        "軽自動車税の2026年度の納期限は6月1日でした。「毎年5月31日」と固定せず、年度の公式一覧で確認してください。納付が難しい場合は税務課収納係053-576-4536、国保税は保険年金課053-576-4585へ早めに相談できます。"
-      ],
-      "sources": [
-        {
-          "url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/zeimuka/gyomuannai/3/2106.html",
-          "label": "市公式：市税の納期限"
-        },
-        {
-          "url": "https://www.city.kosai.shizuoka.jp/material/files/group/5/R8noukiitiran.pdf",
-          "label": "市公式PDF：令和8年度市税等納期限一覧表"
-        }
-      ],
-      "pages": [
-        "/life/work-life/city-tax-payment/",
-        "/life/work-life/light-vehicle-tax/",
-        "/life/work-life/national-health-insurance-tax/",
-        "/life/housing/property-tax/",
-        "/life/work-life/tax/"
-      ],
-      "home": true,
-      "summary": "2026年11月30日（月）が固定資産税・都市計画税3期と国保税5期の期限です。税目と期別を納税通知書で確認してください。"
+      "home": false,
+      "summary": "2026年度は市立小中学校とも給食費が無償。月を通して給食を停止する世帯向けの給付も案内されています。",
+      "expires": "2027-03-31T23:59:59+09:00"
     },
     {
       "id": "mynumber-hours",
@@ -305,7 +402,9 @@
         "/life/start-living/city-hall-branches/"
       ],
       "home": false,
-      "summary": "市民課のカード専用窓口は、夜間が2026年12月22日・2027年1月14日の17時30分〜18時30分、休日が2026年12月13日・2027年1月31日の9時〜11時30分と案内されています。利用希望日の4日前までの予約が必要です。"
+      "summary": "市民課のカード専用窓口は、夜間が2026年12月22日・2027年1月14日の17時30分〜18時30分、休日が2026年12月13日・2027年1月31日の9時〜11時30分と案内されています。利用希望日の4日前までの予約が必要です。",
+      "checked_at": "2026-12-12",
+      "expires": "2027-01-31T11:30:00+09:00"
     },
     {
       "id": "after-school",
@@ -342,7 +441,8 @@
         "/life/education/school-expense-support/"
       ],
       "home": false,
-      "summary": "市公式に2027年度の新入学学用品費の入学前支給案内が掲載されています。申請時期・対象条件・必要書類は最新の案内PDFをご確認ください。審査があり、申請すれば必ず支給される制度ではありません。"
+      "summary": "市公式に2027年度の新入学学用品費の入学前支給案内が掲載されています。申請時期・対象条件・必要書類は最新の案内PDFをご確認ください。審査があり、申請すれば必ず支給される制度ではありません。",
+      "expires": "2027-03-31T23:59:59+09:00"
     },
     {
       "id": "vaccination",
@@ -366,14 +466,15 @@
         "/life/health-medical/vaccinations/"
       ],
       "home": false,
-      "summary": "2026年度の帯状疱疹定期接種の対象期間は2027年3月31日までです。市の10月25日更新案内は、2回接種の不活化ワクチンを希望する場合、原則2か月の間隔を確保するため1月上旬までに1回目を接種するよう案内しています。個別の接種可否・間隔は医師へ相談してください。"
+      "summary": "2026年度の帯状疱疹定期接種の対象期間は2027年3月31日までです。市の10月25日更新案内は、2回接種の不活化ワクチンを希望する場合、原則2か月の間隔を確保するため1月上旬までに1回目を接種するよう案内しています。個別の接種可否・間隔は医師へ相談してください。",
+      "expires": "2027-03-31T23:59:59+09:00"
     },
     {
       "id": "baas",
-      "title": "企業シャトルBaaS：通年運行と11月25日の停留所休止",
+      "title": "企業シャトルBaaSの運休日と乗車券",
       "paragraphs": [
         "企業シャトルBaaSは2026年1月14日から通年運行となっています。1乗車100円で、事前購入の乗車券または対象の助成券等を利用し、車内での現金払いはできません。土日祝日・年末年始のほか企業休業日等に運休があります。",
-        "2026年11月25日は舗装工事のため、デンソー線の豊橋東製作所行き「原町」停留所に停車しないと案内されています。反対方向や全路線の運休という意味ではありません。利用前に公式の運行情報をご確認ください。"
+        "年末年始は12月29日〜1月3日が運休です。路線別の時刻表と各企業の休業日は、市の運行案内で確認してください。"
       ],
       "sources": [
         {
@@ -386,8 +487,9 @@
         "/life/living-soon/transportation/",
         "/life/parents-care/elderly-transportation/"
       ],
-      "home": true,
-      "summary": "2026年11月25日はデンソー線・豊橋東製作所行き「原町」に停車しません。通年運行・乗車券の利用方法も確認できます。"
+      "home": false,
+      "summary": "土日祝日・年末年始のほか、企業の休業日も運休します。乗車券は事前に購入してください。",
+      "checked_at": "2026-12-12"
     },
     {
       "id": "farmland",
@@ -491,101 +593,6 @@
       "summary": "市県民税の申告は、2026年度分からマイナンバーカードを利用した電子申告にも対応しています。給与支払報告書や所得税の確定申告等により市県民税の申告が不要となる場合もあるため、まず申告の要否を確認してください。"
     },
     {
-      "id": "library-outage",
-      "title": "図書館サイトは障害中、蔵書検索・予約は別システムへ",
-      "paragraphs": [
-        "2026年11月24日確認時点で、湖西市立図書館のウェブサイトはサーバー障害による停止を告知しています。復旧見込みは未定ですが、蔵書検索・予約システム（OPAC）は通常どおり利用できると案内されています。",
-        "館の利用・貸出登録・学習スペースなどの問い合わせは中央図書館053-576-4351、新居図書館053-594-3155へ。ウェブサイトの障害を図書館の休館と混同せず、開館状況は各館に確認してください。"
-      ],
-      "sources": [
-        {
-          "url": "https://www.lib.kosai.shizuoka.jp/",
-          "label": "図書館公式：サーバー障害のお知らせ・問い合わせ先"
-        },
-        {
-          "url": "https://www.iw.licsre-saas.jp/kosai/webopac/index.do",
-          "label": "図書館公式：蔵書検索・予約システム（OPAC）"
-        }
-      ],
-      "pages": [
-        "/life/play-out/visit-library/",
-        "/life/education/study-facilities/",
-        "/life/play-out/cultural-facilities/"
-      ],
-      "home": true,
-      "summary": "図書館ウェブサイトはサーバー障害中です。蔵書検索・予約は別のOPACへ進めます。利用案内は各館にお問い合わせください。",
-      "checked_at": "2026-11-24"
-    },
-    {
-      "id": "ochiba-cleaning",
-      "title": "おちばの里親水公園：12月4日のトイレ等休止",
-      "pages": [
-        "/life/play-out/find-parks/",
-        "/life/play-out/kids-playgrounds/"
-      ],
-      "summary": "12月4日は清掃終了予定の16時頃まで、トイレ・手洗い場等が使えません。",
-      "paragraphs": [
-        "2026年12月4日（金）は貯水槽・トイレ清掃のため、作業終了予定の16時頃まで公園内のトイレ・手洗い場等を使用できません。",
-        "同公園のバーベキュー・キャンプは2024年3月末で終了しています。"
-      ],
-      "sources": [
-        {
-          "label": "おちばの里親水公園",
-          "url": "https://www.city.kosai.shizuoka.jp/shiseijoho/chosha_shisetsuannai/3564.html"
-        }
-      ],
-      "home": true,
-      "discover": [
-        "ochiba-haiji"
-      ],
-      "discover_summary": "おちばの里親水公園では、12月4日の16時頃までトイレ・手洗い場等を使えません。",
-      "checked_at": "2026-11-24"
-    },
-    {
-      "id": "arai-exhibition",
-      "title": "新居関所史料館：11月28日から「写真でみる新居の近現代」",
-      "pages": [
-        "/life/play-out/cultural-facilities/"
-      ],
-      "summary": "11月28日〜12月25日。明治から平成にかけての新居の写真を展示します。",
-      "paragraphs": [
-        "開館50周年の第3弾「写真でみる新居の近現代」は2026年11月28日（土）〜12月25日（金）です。前回の「古記録からたどる新居の歴史」は11月23日に終了しました。",
-        "開館は9時〜16時30分、月曜休館。入館料は大人400円、小中学生150円。旅籠紀伊国屋資料館との共通券は大人500円、小中学生200円です。"
-      ],
-      "sources": [
-        {
-          "label": "新居関所史料館企画展情報",
-          "url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/kanko/spot/araisekiato/11459.html"
-        }
-      ],
-      "home": true,
-      "discover": [
-        "arai-sekisho"
-      ],
-      "discover_summary": "前回展は11月23日に終了。11月28日〜12月25日は「写真でみる新居の近現代」を開催予定です。",
-      "checked_at": "2026-11-24"
-    },
-    {
-      "id": "pool-yearend",
-      "title": "アメニティプラザ：年末年始のプール休止",
-      "pages": [
-        "/life/play-out/swimming-pools/",
-        "/life/play-out/sports-facilities/"
-      ],
-      "summary": "プールは2026年12月21日〜2027年1月5日、清掃・点検のため休止。",
-      "paragraphs": [
-        "市の2026〜2027年末年始業務案内では、プール施設は清掃・点検のため2026年12月21日（月）〜2027年1月5日（火）休止とされています。施設内の他設備の営業日とは区別して確認してください。"
-      ],
-      "sources": [
-        {
-          "label": "年末年始の業務案内",
-          "url": "https://www.city.kosai.shizuoka.jp/shiseijoho/chosha_shisetsuannai/7539.html"
-        }
-      ],
-      "home": true,
-      "checked_at": "2026-11-24"
-    },
-    {
       "id": "arai-gym-website",
       "title": "新居体育館：独自サイト停止中の確認先",
       "pages": [
@@ -603,7 +610,8 @@
           "url": "https://www.city.kosai.shizuoka.jp/kanko_bunka_sports/sportsshisetsu/4454.html"
         }
       ],
-      "home": true
+      "home": false,
+      "checked_at": "2026-12-12"
     },
     {
       "id": "kaikokan-bbq-winter",
@@ -625,37 +633,9 @@
         "kaikokan"
       ],
       "discover_summary": "海湖館のバーベキュー場は12月〜3月に休業します。営業再開は4月以降の案内です。",
-      "home": true,
-      "checked_at": "2026-11-24"
-    },
-    {
-      "id": "hamanagawa-solstice-2026",
-      "title": "12月22日正午、浜名川親水公園で冬至の日時計",
-      "summary": "アーチ下のステージで正午に観察。観光協会の鑑賞目安は11時45分〜12時15分頃です。",
-      "paragraphs": [
-        "2026年12月22日（火）、浜名川親水公園のアーチ下のステージで冬至の日時計の見学会が開かれます。正午に光の変化が起き、観光協会は11時45分〜12時15分頃を鑑賞の目安としています。雲や雨で太陽が見えない場合は観察できないことがあります。",
-        "同日に案内されている橋本宿のガイド付きツアーには定員と締切があります。集合時刻や申込状況はツアー案内を確認してください。"
-      ],
-      "sources": [
-        {
-          "url": "https://hamanako-kosai.jp/news-event/13360/",
-          "label": "湖西・新居観光協会：日時計見学会"
-        },
-        {
-          "url": "https://hamanako-kosai.jp/news-event/13666/",
-          "label": "湖西・新居観光協会：橋本宿のガイド付きツアー"
-        }
-      ],
-      "pages": [
-        "/discover/nakane-gardens/"
-      ],
-      "discover": [
-        "nakane-gardens",
-        "ogaji-hashimoto"
-      ],
-      "discover_summary": "12月22日正午、浜名川親水公園で冬至の日時計を観察できます。天候により見えないことがあります。",
-      "home": true,
-      "checked_at": "2026-11-24"
+      "home": false,
+      "checked_at": "2026-11-24",
+      "expires": "2027-03-31T23:59:59+09:00"
     },
     {
       "id": "honkouji-garden-winter",
@@ -679,7 +659,53 @@
         "honkouji"
       ],
       "discover_summary": "本興寺の庭園は冬季15時30分まで。木曜日は庭園拝観が休みです。"
+    },
+    {
+      "id": "certificates",
+      "title": "住民票などをコンビニで受け取る前に",
+      "paragraphs": [
+        "住民票の写しや印鑑登録証明書などをコンビニで受け取るには、有効な利用者証明用電子証明書を搭載したマイナンバーカードと、数字4桁の暗証番号が必要です。",
+        "発行できる証明書や停止予定は市の案内で確認してください。コンビニで取得できない場合は、証明書の種類に応じて窓口や郵送、電話予約による時間外交付も確認できます。"
+      ],
+      "sources": [
+        {
+          "label": "湖西市｜コンビニ交付の対象・利用時間・停止予定",
+          "url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/shiminka/gyomuannai/6/4/2274.html"
+        }
+      ],
+      "pages": [
+        "/life/start-living/certificates/",
+        "/life/start-living/resident-registration/",
+        "/life/start-living/city-hall-branches/",
+        "/life/start-living/mynumber/",
+        "/life/work-life/my-number-card/",
+        "/life/work-life/tax/",
+        "/life/work-life/tax-certificates/"
+      ],
+      "home": false,
+      "summary": "証明書の種類と利用できる時間、メンテナンス予定を市のページで確認できます。",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "ochiba-park",
+      "title": "おちばの里親水公園の利用ルール",
+      "pages": [
+        "/life/play-out/find-parks/",
+        "/life/play-out/kids-playgrounds/"
+      ],
+      "summary": "公園でのバーベキュー・キャンプは終了しています。",
+      "paragraphs": [
+        "おちばの里親水公園でのバーベキュー・キャンプは2024年3月末で終了しました。体験講座などを開く場合は、行為許可の手続きを市に確認してください。"
+      ],
+      "sources": [
+        {
+          "label": "湖西市｜おちばの里親水公園の設備・利用案内",
+          "url": "https://www.city.kosai.shizuoka.jp/shiseijoho/chosha_shisetsuannai/3564.html"
+        }
+      ],
+      "home": false,
+      "checked_at": "2026-12-12"
     }
   ],
-  "updated_at": "2026-11-25"
+  "updated_at": "2026-12-12"
 }

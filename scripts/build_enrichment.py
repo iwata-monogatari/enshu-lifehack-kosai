@@ -10,6 +10,7 @@ from guide_photos import with_guide_photo
 from html import escape,unescape
 from urllib.parse import quote
 from generate_pages import load_content_map
+from refresh_current_information import quick_html
 from archive_links import add_photo_links
 
 ROOT=Path(__file__).resolve().parent.parent
@@ -141,7 +142,7 @@ def build_audiences():
  # Editorial routes connect sourced guides; no invented travel times or personal experiences.
  body='<section><h2>新居宿で歴史を知る</h2><p>新居関所は9:00〜16:30、大人400円・小中学生150円。紀伊国屋資料館との共通券は大人500円・小中学生200円です。紀伊国屋は関所から西へ約170m、専用駐車場がないため関所駐車場を利用します。</p><p>小松楼は9:00〜17:00、入館無料。3施設とも通常の月曜休館がありますが、祝日と年末年始の扱いは施設ごとに確認してください。</p>'+sources([{'label':'新居関所・史料館','url':'https://www.city.kosai.shizuoka.jp/soshikiichiran/kanko/spot/araisekiato/10304.html'},{'label':'紀伊国屋資料館','url':'https://www.city.kosai.shizuoka.jp/soshikiichiran/kanko/spot/8958.html'},{'label':'小松楼','url':'https://www.city.kosai.shizuoka.jp/soshikiichiran/kanko/spot/8959.html'}])+'</section>'
  body+='<section><h2>白須賀宿と潮見坂</h2><p>おんやど白須賀は10:00〜16:00、入館無料。駐車場は4台なので、満車時の周辺への無断駐車は避けてください。道の駅潮見坂では売店・食堂・足湯の営業時間がそれぞれ異なります。一般道側駐車場からは階段があるため、移動のしやすさも確認して計画します。</p>'+sources([{'label':'おんやど白須賀','url':'https://www.city.kosai.shizuoka.jp/soshikiichiran/kanko/spot/shirasukashuku/1221.html'},{'label':'道の駅潮見坂','url':'https://www.city.kosai.shizuoka.jp/soshikiichiran/kanko/spot/michinoeki/12187.html'}])+'</section>'
- body+='<section><h2>浜名湖と公園を楽しむ前に</h2><p>海湖館の体験は実施日・予約条件を確認してから訪問。海釣公園駐車場は24時間ごと400円、30分以内の出庫は無料で、現金のみです。2026年の新居弁天海水浴場の開設は8月30日で終了しています。</p><p>おちばの里親水公園ではバーベキュー・キャンプは利用できません。12月4日はトイレ等の一時休止があります。トキワマンサクは例年4月中旬の花で、今回の秋冬の開花情報としては案内していません。</p>'+sources([{'label':'海湖館','url':'https://www.city.kosai.shizuoka.jp/soshikiichiran/kanko/spot/7641.html'},{'label':'海釣公園駐車場','url':'https://www.city.kosai.shizuoka.jp/soshikiichiran/kanko/spot/10535.html'},{'label':'海水浴場','url':'https://www.city.kosai.shizuoka.jp/soshikiichiran/kanko/spot/10260.html'},{'label':'おちばの里親水公園','url':'https://www.city.kosai.shizuoka.jp/shiseijoho/chosha_shisetsuannai/3564.html'},{'label':'トキワマンサク','url':'https://www.city.kosai.shizuoka.jp/soshikiichiran/kanko/spot/1278.html'}])+'</section>'
+ body+='<section><h2>浜名湖と公園を楽しむ前に</h2><p>海湖館の体験は実施日・予約条件を確認してから訪問。海釣公園駐車場は24時間ごと400円、30分以内の出庫は無料で、現金のみです。2026年の新居弁天海水浴場の開設は8月30日で終了しています。</p><p>おちばの里親水公園ではバーベキュー・キャンプは利用できません。トキワマンサクは例年4月中旬の花で、今回の秋冬の開花情報としては案内していません。</p>'+sources([{'label':'海湖館','url':'https://www.city.kosai.shizuoka.jp/soshikiichiran/kanko/spot/7641.html'},{'label':'海釣公園駐車場','url':'https://www.city.kosai.shizuoka.jp/soshikiichiran/kanko/spot/10535.html'},{'label':'海水浴場','url':'https://www.city.kosai.shizuoka.jp/soshikiichiran/kanko/spot/10260.html'},{'label':'おちばの里親水公園','url':'https://www.city.kosai.shizuoka.jp/shiseijoho/chosha_shisetsuannai/3564.html'},{'label':'トキワマンサク','url':'https://www.city.kosai.shizuoka.jp/soshikiichiran/kanko/spot/1278.html'}])+'</section>'
  body+='<p class="confirmed">上記の利用情報は2026年11月21日に市公式の掲載内容を照合しました。当日の天候・臨時休館・混雑は別途確認が必要です。</p>'+cards([('/kosai-directory/','施設の所在地・連絡先を見る','開館時間や休止情報を施設名で検索。'),('/life/play-out/cultural-facilities/','直近の展示情報を見る','新居関所の開催中・次回の企画展。'),('/life/start-living/public-transit/','公共交通を確認','バスや鉄道の公式時刻表へ。')])
  write('/discover/','湖西の歴史・自然を訪ねる','新居宿、白須賀宿、浜名湖周辺。場所の魅力と、出かける前に確認したい利用条件をまとめました。',body,icon='🌿',synonyms=['観光','新居関所','紀伊国屋','潮見坂','白須賀'])
  visitors='<h2>行き先を決める</h2>'+cards([('/discover/','歴史・自然の見どころ','新居宿・白須賀・浜名湖周辺の訪問案内。'),('/kosai-directory/','営業時間と所在地','施設名や地区で検索して公式案内へ。')])+'<h2>出発前に確認する</h2>'+topiccards([BY_HREF[h] for h in ['/life/play-out/parking-access/','/life/start-living/public-transit/','/life/emergency/evacuation-hazard-map/','/life/health-medical/holiday-night-emergency-care/']])+'<p>入館料・駐車料金・体験料金は別々です。日帰りの予定でも、休館日、帰りの便、海岸周辺の警報を確認しておきましょう。</p>'
@@ -153,24 +154,15 @@ def build_audiences():
 
 def update_home():
  home=ROOT/'index.html';text=home.read_text(encoding='utf-8')
- purpose='<section class="home-purpose"><p class="eyebrow">暮らしの場面から</p><h2>何から始めるか、ここから探す</h2>'+cards([('/hub/'+h['id']+'/',h['icon']+' '+h['title'],h['lead']) for h in HUBS])+'</section>'
- purpose+='<section class="audience-section"><h2>あなたに合う入口</h2>'+cards([('/for-visitors/','湖西に出かける','見どころ、施設、交通、出発前の確認。'),('/for-parents/','湖西に親・実家がある','介護の相談先、家の管理、相続の準備。'),('/for-moving/','湖西で暮らしたい','通学区、移動、防災、転入の手続き。')])+'</section>'
- purpose+='<section class="home-tools"><h2>調べる・準備する・連絡する</h2>'+cards([('/questions/','質問から探す','制度名がわからなくても、言葉から回答へ。'),('/checklist/','準備チェックリスト','転居・出産・退職・介護・相続などを整理。'),('/kosai-directory/','施設・窓口を探す','所在地・電話・営業時間・利用条件。'),('/tools/care-center/','介護の担当窓口を選ぶ','自治会から地域包括支援センターを表示。')])+'</section>'
- purpose+='<section class="frequent-links"><h2>よく使う手続きへ</h2><div class="quick-links">'+''.join(link(h,t) for h,t in [('/life/start-living/certificates/','住民票・戸籍'),('/life/start-living/garbage-sorting-calendar/','ごみの収集日'),('/life/start-living/water-start-stop-fees/','水道の開始・中止'),('/life/family-grow/nursery-childcare/','保育園の申込'),('/life/parents-care/care-certification-support-center/','介護認定'),('/life/end-of-life/bereavement-procedures/','おくやみ手続き')])+'</div></section>'
+ purpose='<section class="home-purpose"><h2>暮らしの場面から探す</h2>'+cards([('/hub/'+h['id']+'/',h['icon']+' '+h['title'],h['lead']) for h in HUBS])+'</section>'
+ purpose+='<section class="audience-section"><h2>湖西に出かける方・離れて暮らす方へ</h2>'+cards([('/for-visitors/','湖西に出かける','見どころ、施設、交通、出発前の確認。'),('/for-parents/','湖西に親・実家がある','介護の相談先、家の管理、相続の準備。'),('/for-moving/','湖西で暮らしたい','通学区、移動、防災、転入の手続き。')])+'</section>'
+ purpose+='<section class="home-tools"><h2>相談先や持ち物を調べる</h2>'+cards([('/questions/','質問から探す','制度名がわからなくても、言葉から回答へ。'),('/checklist/','準備チェックリスト','転居・出産・退職・介護・相続などを整理。'),('/kosai-directory/','施設・窓口を探す','所在地・電話・営業時間・利用条件。'),('/tools/care-center/','介護の担当窓口を選ぶ','自治会から地域包括支援センターを表示。')])+'</section>'
+ purpose+='<section class="frequent-links"><h2>手続き別のガイド</h2><div class="quick-links">'+''.join(link(h,t) for h,t in [('/life/start-living/certificates/','住民票・戸籍'),('/life/start-living/garbage-sorting-calendar/','ごみの分別'),('/life/start-living/water-start-stop-fees/','水道の開始・中止'),('/life/family-grow/nursery-childcare/','保育園の申込'),('/life/parents-care/care-certification-support-center/','介護認定'),('/life/end-of-life/bereavement-procedures/','おくやみ手続き')])+'</div></section>'
  purpose+='<p class="all-tools-link"><a href="/guides/">すべての暮らしガイドを見る →</a>　<a href="/tools/">便利ツール一覧 →</a></p>'
  wrapped='<!-- ENRICHMENT:START -->'+purpose+'<!-- ENRICHMENT:END -->'
- text=re.sub(r'<!-- ENRICHMENT:START -->.*?<!-- ENRICHMENT:END -->','',text,flags=re.S)
- pos=text.index('<section id="category-links"');text=text[:pos]+wrapped+text[pos:]
- emergency='<nav class="emergency-strip" aria-label="緊急時の入口"><strong>急いでいるとき</strong><a href="tel:119">火事・救急 119</a><a href="tel:110">事件・事故 110</a><a href="/emergency/">受診・避難・相談先 →</a></nav>'
- text=re.sub(r'<nav class="emergency-strip".*?</nav>','',text,flags=re.S)
- pos=text.index('<section class="site-search"');text=text[:pos]+emergency+text[pos:]
- text=re.sub(r'<!-- CURRENT:QUICK:START -->.*?<!-- CURRENT:QUICK:END -->','',text,flags=re.S)
- current=load('current-updates.json')
- # Keep the brief alert separate from the complete list below.
- quick='<!-- CURRENT:QUICK:START --><aside class="current-quick"><strong>'+e(current.get('updated_at',current['checked_at']))+'更新の主な案内</strong>'+''.join(link(i['pages'][0],i['title']) for i in [i for i in current['items'] if i.get('home')][:2])+'<a href="#current-information">休止・受付期限・お出かけの最新情報をまとめて見る →</a></aside><!-- CURRENT:QUICK:END -->'
- pos=text.index('<!-- ENRICHMENT:START -->');text=text[:pos]+quick+text[pos:]
- text=text.replace('住民票、税金、ごみ、子育て、介護、空き家、おくやみなど、湖西市の公式情報へ進むための入口を整理しています。','手続きの期限や持ち物、子育て、親の介護、住まい、休日のお出かけ。質問検索・準備チェック・施設案内から、必要な公式情報へ進めます。')
- text=re.sub(r'<meta name="description" content="[^"]*">','<meta name="description" content="湖西市の手続き・子育て・介護・住まい・観光を目的別に案内。最新の受付期限、必要書類、準備チェックリスト、施設・窓口検索、自治会別の介護相談先を調べられる非公式ナビです。">',text,count=1)
+ text=re.sub(r'<!-- ENRICHMENT:START -->.*?<!-- ENRICHMENT:END -->',lambda _:wrapped,text,flags=re.S)
+ quick=quick_html(load('current-updates.json'))
+ text=re.sub(r'<!-- CURRENT:QUICK:START -->.*?<!-- CURRENT:QUICK:END -->',lambda _: '<!-- CURRENT:QUICK:START -->'+quick+'<!-- CURRENT:QUICK:END -->',text,flags=re.S)
  home.write_text(text,encoding='utf-8',newline='\n')
 
 def main():
@@ -178,6 +170,8 @@ def main():
  import sys
  from discover_render import build as build_discover
  stories=build_discover(sys.modules[__name__])
+ # The calendar is maintained directly as a static page.
+ REGISTRY.append({'href': '/kurashi-calendar/', 'title': '地区別のごみ収集日・休日当番医・手続きの締切', 'category': 'ごみ・暮らしカレンダー', 'icon': '🗓️', 'synonyms': ['ごみ', 'ごみの日', '今日のごみ', '明日のごみ', 'ごみ収集日', '収集日', 'ごみカレンダー', 'ごみ出し', 'A地区', 'B地区', '休日当番医', '当番薬局', '納期限', '締切', 'くらしカレンダー'], 'status': 'published'})
  (ROOT/'data/auxiliary-pages.json').write_text(json.dumps(REGISTRY,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
  print(json.dumps({'pages':len(REGISTRY),'articles':stories,'questions':n,'facilities':len(DIRECTORY['items']),'checklists':len(CHECKS)},ensure_ascii=False))
 if __name__=='__main__':main()

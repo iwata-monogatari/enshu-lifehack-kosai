@@ -16,10 +16,16 @@ def main():
     auxiliary_path = ROOT / 'data/auxiliary-pages.json'
     auxiliary = json.loads(auxiliary_path.read_text(encoding='utf-8')) if auxiliary_path.exists() else []
     urls = ['/', '/terms/'] + sorted({t['href'] for t in published + auxiliary})
+    # Keep previously reviewed modification dates. Do not use the build date for every page.
+    import re
+    out = ROOT / 'sitemap.xml'
+    dates = dict(re.findall(r'<loc>([^<]+)</loc>\s*<lastmod>([\d-]+)</lastmod>', out.read_text(encoding='utf-8'))) if out.exists() else {}
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u in urls:
-        lines.append(f'<url><loc>{SITE}{u}</loc></url>')
+        stamp = dates.get(SITE+u)
+        lastmod = f'<lastmod>{stamp}</lastmod>' if stamp else ''
+        lines.append(f'<url><loc>{SITE}{u}</loc>{lastmod}</url>')
     lines.append('</urlset>')
     out = ROOT / 'sitemap.xml'
     out.write_text('\n'.join(lines) + '\n', encoding='utf-8')

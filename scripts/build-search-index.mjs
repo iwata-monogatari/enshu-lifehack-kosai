@@ -44,6 +44,12 @@ function main() {
   const topicsMaster = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/topics_master.json'), 'utf8'));
   const auxiliary = path.join(ROOT, 'data/auxiliary-pages.json');
   if (fs.existsSync(auxiliary)) topicsMaster.push(...JSON.parse(fs.readFileSync(auxiliary, 'utf8')));
+  const { categories } = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/categories.json'), 'utf8'));
+  const labels = new Map(categories.flatMap(c => c.items.map(i => [new URL(i.url).pathname, i.label])));
+  const extraTerms = {
+    '/life/start-living/garbage-sorting-calendar/': ['ごみ','ごみ分別','ごみの分別','資源ごみ'],
+    '/life/start-living/how-to-garbage/': ['ごみ','分別','ごみ分別','ごみの分別','家庭ごみ'],
+  };
   const searchIndex = topicsMaster
     .map((topic) => {
       const lead = extractLead(topic.href);
@@ -51,9 +57,9 @@ function main() {
       return {
         href: topic.href,
         icon: topic.icon,
-        title: topic.title,
+        title: labels.get(topic.href) || topic.title,
         category: topic.category,
-        synonyms: topic.synonyms || [],
+        synonyms: [...new Set([...(topic.synonyms || []), ...(extraTerms[topic.href] || []), ...(labels.has(topic.href) ? [topic.title] : [])])],
         lead,
       };
     })

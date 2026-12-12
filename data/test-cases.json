@@ -18,5 +18,16 @@
   { "query": "図書館", "expectedHrefIncludesAny": ["/life/play-out/visit-library/"] },
   { "query": "粗大ごみ", "expectedHrefIncludesAny": ["/life/start-living/bulky-garbage-dropoff/", "/life/moving-out/bulk-garbage-cleaning/"] },
   { "query": "マイナンバー", "expectedHrefIncludesAny": ["/life/start-living/mynumber/", "/life/work-life/my-number-card/"] },
-  { "query": "認知症", "expectedHrefIncludesAny": ["/life/parents-care/dementia-consultation/"] }
+  { "query": "認知症", "expectedHrefIncludesAny": ["/life/parents-care/dementia-consultation/"] },
+  {"query": "湖西市 ごみ", "expectedHrefIncludesAny": ["/kurashi-calendar/"]},
+  {"query": "ゴミ", "expectedHrefIncludesAny": ["/kurashi-calendar/"]},
+  {"query": "ごみ 収集日", "expectedHrefIncludesAny": ["/kurashi-calendar/"]},
+  {"query": "ごみカレンダー", "expectedHrefIncludesAny": ["/kurashi-calendar/"]},
+  {"query": "ｺﾞﾐの日", "expectedHrefIncludesAny": ["/kurashi-calendar/"]},
+  {"query": "明日のゴミ", "expectedHrefIncludesAny": ["/kurashi-calendar/"]},
+  {"query": "休日当番医", "expectedHrefIncludesAny": ["/kurashi-calendar/"]},
+  {"query": "あきや", "expectedHrefIncludesAny": ["/life/housing/vacant-house/"]},
+  {"query": "じゅうみんひょう", "expectedHrefIncludesAny": ["/life/start-living/resident-registration/"]},
+  {"query": "空き家 売却", "expectedHrefIncludesAny": ["/life/housing/sell-house/"]},
+  {"query": "湖西市の介護相談", "expectedHrefIncludesAny": ["/life/troubles-consult/care-consultation/"]}
 ]

@@ -1,10 +1,10 @@
 <!doctype html><html lang="ja"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>湖西市のごみ・暮らしカレンダー｜地区別ごみの日・休日当番医・締切 | 湖西ライフハック</title>
-<meta name="description" content="湖西市の地区別のごみの日、休日当番医、給付金や手続きの締切を1ページに。地区を選ぶと公式の収集カレンダーが開き、締切までの残り日数も表示します。">
+<meta name="description" content="湖西市の町名を選ぶとA地区・B地区別に今日と次回のごみ収集品目を表示。公式の収集表、休日救急当番医・当番薬局、申請・納税の締切も確認できます。">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <!-- PART:head-css:START --><link rel="stylesheet" href="/assets/site.css?v=20260705a"><link rel="stylesheet" href="/assets/enrichment.css?v=20261121a"><!-- PART:head-css:END --><link rel="canonical" href="https://kosai.enshu-lifehack.com/kurashi-calendar/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "湖西市のごみ・暮らしカレンダー", "url": "https://kosai.enshu-lifehack.com/kurashi-calendar/", "description": "湖西市の地区別のごみの日、休日当番医、給付金や手続きの締切を1ページに。地区を選ぶと公式の収集カレンダーが開き、締切までの残り日数も表示します。", "dateModified": "2026-12-02", "inLanguage": "ja"}</script><!-- AISEO:START --><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","@id":"https://kosai.enshu-lifehack.com/kurashi-calendar/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"湖西ライフハック","item":"https://kosai.enshu-lifehack.com/"},{"@type":"ListItem","position":2,"name":"ごみ・暮らしカレンダー","item":"https://kosai.enshu-lifehack.com/kurashi-calendar/"}]}]}</script><!-- AISEO:END -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "湖西市のごみ・暮らしカレンダー", "url": "https://kosai.enshu-lifehack.com/kurashi-calendar/", "description": "湖西市の町名を選ぶとA地区・B地区別に今日と次回のごみ収集品目を表示。公式の収集表、休日救急当番医・当番薬局、申請・納税の締切も確認できます。", "dateModified": "2026-12-12", "inLanguage": "ja"}</script><!-- AISEO:START --><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","@id":"https://kosai.enshu-lifehack.com/kurashi-calendar/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"湖西ライフハック","item":"https://kosai.enshu-lifehack.com/"},{"@type":"ListItem","position":2,"name":"ごみ・暮らしカレンダー","item":"https://kosai.enshu-lifehack.com/kurashi-calendar/"}]}]}</script><!-- AISEO:END -->
 </head><body>
 <!-- PART:header:START --><header class="site"><div class="wrap"><a class="logo" href="/">湖西ライフハック</a><span class="tag">湖西市の暮らしと手続きが、すぐわかる</span></div></header><!-- PART:header:END -->
 <!-- PART:disclaimer:START --><div class="disclaimer"><div class="wrap">湖西ライフハックは湖西市公式サイトではありません。最新・正確な情報は必ず公式ページで確認してください。</div></div><!-- PART:disclaimer:END -->
@@ -12,7 +12,7 @@
 <style>
 .kc{--kc-acc:#1f6f5c;--kc-bg:#f4f8f6;--kc-line:#d5e2dc}
 .kc h1{font-size:1.5rem;line-height:1.4;margin:.4em 0}
-.kc .kc-lead{font-size:1rem}
+.kc .lead{font-size:1rem}
 .kc .kc-today{background:var(--kc-bg);border:1px solid var(--kc-line);border-radius:12px;padding:12px 14px;margin:14px 0;font-weight:700}
 .kc nav.kc-jump{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
 .kc nav.kc-jump a{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:64px;border:1px solid var(--kc-line);border-radius:12px;text-decoration:none;font-weight:700;background:#fff;text-align:center;padding:6px}
@@ -30,11 +30,52 @@
 .kc li.kc-past{opacity:.45}.kc li.kc-next .kc-left{color:#b3261e}
 .kc .kc-note{font-size:.85rem;color:#555}
 .kc .kc-bm{background:#fff8e1;border:1px solid #f0d78c;border-radius:12px;padding:10px 14px;margin:14px 0}
+.kc{--kc-acc:#005d82;--kc-bg:#eef8fb;--kc-line:#cee1e6;color:#163a4b}
+.kc [hidden]{display:none!important}
+.kc .kc-today{background:none;border:none;margin:0 0 8px;padding:0;color:#005d82;font-size:.95rem}
+.kc nav.kc-jump a{line-height:1.5;min-height:68px;padding:6px 2px}
+.kc .kc-box{scroll-margin-top:12px}
+.kc section.kc-box h2{color:#13465a;font-size:1.25rem;margin:0 0 16px;padding:0;border-left:0}
+.kc select{margin-top:7px;border-color:#357998;color:#12394c;min-height:52px}
+.kc .kc-note{margin:.5em 0;color:#39586a}
+.kc #kc-clear{appearance:none;background:white;color:#005679;border:0;font:inherit;text-decoration:underline;cursor:pointer;min-height:44px}
+.kc #kc-area{font-size:1rem;color:#175369;margin:16px 0 5px}
+.kc .collection{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0}
+.kc .collection div{padding:12px 14px;background:#edf7fb;border-radius:10px}
+.kc .collection div+div{background:#eaf6f0;color:#154f42}
+.kc .collection dt{font-size:.9rem;font-weight:700}
+.kc .collection dd{font-weight:800;font-size:1.25rem;margin:4px 0 0}
+.kc details{border:0;background:transparent;margin:0;padding:0}
+.kc details summary{color:#005679;font-weight:700;cursor:pointer;padding:10px 0;min-height:44px}
+.kc ul.kc-links{padding-left:1.2rem}
+.kc ul.kc-links li{margin:.75em 0}
+.kc .kc-season{padding:12px 15px;background:#fff7e7;border-left:4px solid #e9a42d}
+body .kc a:not(.kc-btn):not(.kc-jump a){text-decoration:underline;text-underline-offset:3px}
+.kc .kc-dl small{font-size:.925rem;margin-block:6px}
+.kc .kc-dl b{font-size:1.05rem}
+.kc .kc-dl.kc-next{border-top:2px solid #007ca0}
+.kc .kc-dl.kc-next .kc-left{color:#953309}
+.kc .kc-dl .kc-left{color:#22647b}
+.kc .kc-btn{padding-inline:6px;text-align:center}
+.kc a:focus-visible,.kc summary:focus-visible{outline:3px solid #b45700;outline-offset:2px}
+@media(max-width:580px){
+  .kc .lead{font-size:.93rem}
+  .kc nav.kc-jump a{font-size:.92rem}
+  .kc li.kc-dl{grid-template-columns:auto 1fr auto;padding-block:15px}
+  .kc li.kc-dl b{grid-row:2;grid-column:1/-1;margin-top:5px}
+  .kc li.kc-dl small{grid-row:3}
+  .kc .kc-dl .kc-tag{justify-self:start}
+  .kc .kc-dl .kc-left{grid-column:3;grid-row:1}
+  .kc .collection{grid-template-columns:1fr;gap:6px}
+  .kc .collection div{padding:9px 13px}
+  .kc .collection dd{font-size:1.13rem}
+}
+@media(max-width:355px){.kc nav.kc-jump a{font-size:.8rem}.kc section.kc-box{padding:14px 12px}}
 </style>
 <p class="breadcrumb"><a href="/">湖西ライフハック</a> ／ ごみ・暮らしカレンダー</p>
 <h1><span aria-hidden="true">🗓️</span> 湖西市のごみ・暮らしカレンダー</h1>
-<p class="kc-lead">地区別のごみの日、休日の当番医、給付金や手続きの締切を、1ページにまとめました。<strong>ブックマークしておくと、毎週・毎月すぐ開けます。</strong></p>
-<p class="kc-today" id="kc-today">今日の日付を読み込み中…</p>
+<p class="lead">町名から今日と次回のごみ収集日を調べられます。休日当番医や申請・納付の期限も確認できます。</p>
+<p class="kc-today" id="kc-today">町名ごとの地区は公式収集表をご確認ください。</p>
 <nav class="kc-jump" aria-label="ページ内の移動">
 <a href="#kc-gomi"><span aria-hidden="true">🗑️</span>ごみの日</a>
 <a href="#kc-med"><span aria-hidden="true">🏥</span>休日当番医</a>
@@ -42,61 +83,81 @@
 </nav>
 
 <section class="kc-box" id="kc-gomi">
-<h2><span aria-hidden="true">🗑️</span> 地区別のごみの日</h2>
-<p>収集カレンダーはA地区・B地区に分かれています。自分の地区がどちらか、ごみ出し検索でも確認できます。</p>
-<label for="kc-district"><b>地区を選ぶ</b></label>
-<select id="kc-district"><option value="https://www.city.kosai.shizuoka.jp/soshikiichiran/haikibutsutaisakuka/gyomuannai/2/1/14395.html">A地区・B地区（令和8年度カレンダー）</option><option value="https://www.city.kosai.shizuoka.jp/search_service/gargage_search/index.html">ごみ出し検索（住所・品目）</option></select>
-<a class="kc-btn" id="kc-open" href="https://www.city.kosai.shizuoka.jp/soshikiichiran/haikibutsutaisakuka/gyomuannai/2/1/14395.html" target="_blank" rel="noopener">この地区の公式カレンダーを開く</a>
-<p class="kc-note">選んだ地区は、この端末に記憶されます（次回から自動で選択）。</p>
-<h3>年末年始・分別に迷ったら</h3>
-<ul class="kc-links"><li><a href="https://www.city.kosai.shizuoka.jp/soshikiichiran/haikibutsutaisakuka/gyomuannai/2/1/14395.html" target="_blank" rel="noopener">A地区・B地区（令和8年度カレンダー）</a></li><li><a href="https://www.city.kosai.shizuoka.jp/search_service/gargage_search/index.html" target="_blank" rel="noopener">ごみ出し検索（住所・品目）</a></li><li><a href="https://www.city.kosai.shizuoka.jp/soshikiichiran/haikibutsutaisakuka/gyomuannai/2/gomimotikomi/7605.html" target="_blank" rel="noopener">2026〜2027年 年末年始のごみ案内</a></li><li><a href="https://www.city.kosai.shizuoka.jp/soshikiichiran/haikibutsutaisakuka/gyomuannai/2/1/3127.html" target="_blank" rel="noopener">ごみ分別アプリ</a></li></ul>
-<p class="kc-note">年末年始は収集日がずれる地区があります。12月中に公式カレンダーで最終収集日と収集開始日を確認してください。</p>
+<h2><span aria-hidden="true">🗑️</span> 今日と次回のごみ収集</h2>
+<div id="kc-selection" hidden>
+<label for="kc-district"><b>町名または収集地区を選ぶ</b></label>
+<select id="kc-district"><option value="">地区を選択してください</option>
+<option value="A" data-area="A">A地区（新所原・新居など）</option>
+<option value="B" data-area="B">B地区（鷲津・白須賀など）</option>
+<optgroup label="A地区"><option value="A-新所" data-area="A">新所（A地区）</option><option value="A-大森" data-area="A">大森（A地区）</option><option value="A-岡崎" data-area="A">岡崎（A地区）</option><option value="A-入出" data-area="A">入出（A地区）</option><option value="A-梅田" data-area="A">梅田（A地区）</option><option value="A-新所原" data-area="A">新所原（A地区）</option><option value="A-上ノ原" data-area="A">上ノ原（A地区）</option><option value="A-南上の原" data-area="A">南上の原（A地区）</option><option value="A-神座" data-area="A">神座（A地区）</option><option value="A-太田" data-area="A">太田（A地区）</option><option value="A-青平" data-area="A">青平（A地区）</option><option value="A-大知波" data-area="A">大知波（A地区）</option><option value="A-利木" data-area="A">利木（A地区）</option><option value="A-横山" data-area="A">横山（A地区）</option><option value="A-新居地区" data-area="A">新居地区（A地区）</option></optgroup>
+<optgroup label="B地区"><option value="B-表鷲津" data-area="B">表鷲津（B地区）</option><option value="B-鷲津" data-area="B">鷲津（B地区）</option><option value="B-河美" data-area="B">河美（B地区）</option><option value="B-古見" data-area="B">古見（B地区）</option><option value="B-川尻" data-area="B">川尻（B地区）</option><option value="B-市場" data-area="B">市場（B地区）</option><option value="B-山口" data-area="B">山口（B地区）</option><option value="B-坊瀬" data-area="B">坊瀬（B地区）</option><option value="B-白須賀全区" data-area="B">白須賀全区（B地区）</option></optgroup></select>
+<div aria-live="polite" aria-atomic="true">
+<div id="kc-result" hidden>
+<h3 id="kc-area"></h3>
+<div id="kc-rows">
+<dl class="collection"><div><dt id="kc-date-now"></dt><dd id="kc-today-item"></dd></div><div><dt id="kc-date-next"></dt><dd id="kc-next-item"></dd></div></dl>
+<details id="kc-more"><summary>その後の収集予定</summary><ul id="kc-future"></ul></details>
+<p class="kc-note">家庭ごみは収集日の朝8時までに出してください。表示範囲は2026年12月〜2027年3月です。</p>
+</div>
+<p id="kc-unavailable" hidden>本日は収集データの対象期間外です。<a href="https://www.city.kosai.shizuoka.jp/soshikiichiran/haikibutsutaisakuka/gyomuannai/2/1/14395.html">市の最新カレンダーで収集日を確認してください。</a></p>
+</div>
+</div>
+<a class="kc-btn" id="kc-open" hidden>公式の収集表を開く</a>
+<p class="kc-note">選択はこのブラウザにだけ保存します。<button type="button" id="kc-clear" hidden>選択を解除</button></p>
+</div>
+<noscript>以下の地区一覧から該当する公式PDFをお選びください。</noscript>
+<details class="kc-sources"><summary>町名からA・B地区を確認する</summary><p>湖西市 令和8年度 家庭用ごみ分別収集カレンダー</p><ul class="kc-links"><li><a id="kc-pdf-A" href="https://www.city.kosai.shizuoka.jp/material/files/group/13/reiwa8nenndogomibunnbetusyuuyuukarennda-atiku.pdf">A地区版（PDF・5.1MB）</a><br>新所・大森・岡崎・入出・梅田・新所原・上ノ原・南上の原・神座・太田・青平・大知波・利木・横山・新居地区</li><li><a id="kc-pdf-B" href="https://www.city.kosai.shizuoka.jp/material/files/group/13/reiwa8nenndogomibunnbetusyuusyuukarennda-.pdf">B地区版（PDF・5.1MB）</a><br>表鷲津・鷲津・河美・古見・川尻・市場・山口・坊瀬・白須賀全区</li></ul></details>
+<p class="kc-season" data-kosai-until="2027-01-04T00:00:00+09:00"><b>年末年始の収集休止</b><br>2026年12月26・27日と12月30日〜2027年1月3日は、ごみステーションを利用できません。<a href="https://www.city.kosai.shizuoka.jp/soshikiichiran/haikibutsutaisakuka/gyomuannai/2/gomimotikomi/7605.html">市の年末年始案内を見る</a></p>
+<ul class="kc-links"><li><a href="https://www.city.kosai.shizuoka.jp/soshikiichiran/haikibutsutaisakuka/gyomuannai/2/1/14395.html">市の最新収集表・外国語版・家庭用ごみガイド</a></li><li><a href="https://www.city.kosai.shizuoka.jp/search_service/gargage_search/index.html">市のごみ出し検索</a> ／ <a href="https://www.city.kosai.shizuoka.jp/soshikiichiran/haikibutsutaisakuka/gyomuannai/2/1/3127.html">分別アプリ</a></li><li><a href="/life/start-living/bulky-garbage-dropoff/">粗大ごみの持ち込みと収集依頼</a></li></ul>
 </section>
 
 <section class="kc-box" id="kc-med">
 <h2><span aria-hidden="true">🏥</span> 休日当番医・夜間の相談</h2>
-<p>日曜・祝日・年末年始の当番医は毎週変わります。<strong>受診前に当日の当番を公式ページで確認し、電話してから</strong>向かってください。</p>
-<ul class="kc-links"><li><a href="https://www.city.kosai.shizuoka.jp/soshikiichiran/kenkozoshinka/gyomuannai/2/1248.html" target="_blank" rel="noopener">湖西市 休日救急当番医・休日当番薬局</a></li><li><a href="https://www.city.kosai.shizuoka.jp/soshikiichiran/kenkozoshinka/gyomuannai/2/18313.html" target="_blank" rel="noopener">令和8年4月からの休日当番医 実施日数変更</a></li><li><a href="https://www.hospital.kosai.shizuoka.jp/how_to/kyuukyuu-gairai/" target="_blank" rel="noopener">市立湖西病院 救急外来</a></li><li><a href="https://www.pref.shizuoka.jp/bosaikinkyu/shobo/1064942.html" target="_blank" rel="noopener">静岡県 救急安心電話相談 #7119</a></li><li><a href="https://www.pref.shizuoka.jp/kodomokyoiku/kodomokosodate/kodomokyukyu/1024067.html" target="_blank" rel="noopener">静岡県 子ども医療電話相談 #8000</a></li></ul>
-<p class="kc-note">迷ったら <b>#7119</b>（大人の救急相談）、子どもは <b>#8000</b>。命に関わるときは迷わず <b>119</b>。</p>
+<p>休日当番医のない日があります。<strong>受診前に診療日と医療機関を市の当番表で確認し、必ず電話してください。</strong></p>
+<a class="kc-btn" href="https://www.city.kosai.shizuoka.jp/soshikiichiran/kenkozoshinka/gyomuannai/2/1248.html">湖西市の休日当番医・当番薬局を見る ↗</a><ul class="kc-links"><li><a href="https://www.city.kosai.shizuoka.jp/soshikiichiran/kenkozoshinka/gyomuannai/2/18313.html" target="_blank" rel="noopener">令和8年4月からの休日当番医 実施日数変更</a></li><li><a href="https://www.hospital.kosai.shizuoka.jp/how_to/kyuukyuu-gairai/" target="_blank" rel="noopener">市立湖西病院 救急外来</a></li><li><a href="https://www.pref.shizuoka.jp/bosaikinkyu/shobo/1064942.html" target="_blank" rel="noopener">静岡県 救急安心電話相談 #7119</a></li><li><a href="https://www.pref.shizuoka.jp/kodomokyoiku/kodomokosodate/kodomokyukyu/1024067.html" target="_blank" rel="noopener">静岡県 子ども医療電話相談 #8000</a></li></ul>
+<p class="kc-note">受診を迷ったら、大人は <b>#7119</b>、子どもは <b>#8000</b> へ。どちらも24時間対応です。命に関わるときはすぐに <a href="tel:119"><b>119</b></a> へ。</p>
 </section>
 
 <section class="kc-box" id="kc-dl">
-<h2><span aria-hidden="true">⏰</span> 給付金・手続きの締切カレンダー</h2>
-<p>この冬〜春に、暮らしと家計に関わる主な締切です。残り日数は自動で表示されます。</p>
-<ol class="kc-dls"><li class="kc-dl" data-date="2026-12-28"><span class="kc-date">12/28</span><span class="kc-tag">手続き</span><b>年内の役所窓口は多くが12月28日まで</b><small>年末年始（12/29〜1/3）は閉庁が一般的。証明書や届出は年内に。</small><span class="kc-left"></span></li><li class="kc-dl" data-date="2026-12-31"><span class="kc-date">12/31</span><span class="kc-tag">税</span><b>ふるさと納税の2026年分寄附</b><small>2026年分の控除にしたい寄附は12月31日まで。</small><span class="kc-left"></span></li><li class="kc-dl" data-date="2027-01-10"><span class="kc-date">1/10</span><span class="kc-tag">税</span><b>ふるさと納税 ワンストップ特例申請書</b><small>寄附先自治体へ翌年1月10日必着が原則。</small><span class="kc-left"></span></li><li class="kc-dl" data-date="2027-02-01"><span class="kc-date">2/1</span><span class="kc-tag">税</span><b>償却資産の申告（賃貸・事業用資産がある方）</b><small>1月31日が日曜のため2月1日まで。</small><span class="kc-left"></span></li><li class="kc-dl" data-date="2027-03-15"><span class="kc-date">3/15</span><span class="kc-tag">税</span><b>確定申告・住民税申告（2/16〜3/15）</b><small>医療費控除・年金受給者の申告もこの期間。贈与税も3/15まで。</small><span class="kc-left"></span></li><li class="kc-dl" data-date="2027-03-31"><span class="kc-date">3/31</span><span class="kc-tag">給付金</span><b>年度末：給付金・補助金の申請締切が集中</b><small>市町の給付金・補助金は年度末締切が多い。公式の新着情報で確認。</small><span class="kc-left"></span></li></ol>
-<p class="kc-note">湖西市独自の給付金・補助金は、内容と締切を<a href="https://www.city.kosai.shizuoka.jp/" target="_blank" rel="noopener">湖西市公式サイト</a>の新着情報で必ず確認してください。</p>
-<h3>親・実家のことで期限がある手続き</h3>
+<h2><span aria-hidden="true">⏰</span> 湖西市の申請・納付カレンダー</h2>
+<p>2026年12月〜2027年3月の主な日程です。日付は日本時間で表示します。受付時間や郵送の必着日は各リンク先で確認してください。</p>
+<ol class="kc-dls">
+<li class="kc-dl" data-date="2026-12-15" data-kosai-until="2026-12-15T23:59:59+09:00"><time class="kc-date" datetime="2026-12-15">12/15</time><span class="kc-tag">寄附</span><b><a href="https://www.city.kosai.shizuoka.jp/soshikiichiran/kanko/1_1/9388.html">湖西市へのふるさと納税の申込み</a></b><small>払込取扱票・コンビニ払い・銀行振込は12月15日までに申し込み、28日までに入金します。</small><span class="kc-left"></span></li>
+<li class="kc-dl" data-date="2026-12-17" data-kosai-until="2026-12-17T23:59:59+09:00"><time class="kc-date" datetime="2026-12-17">12/17</time><span class="kc-tag">ごみ</span><b><a href="https://www.city.kosai.shizuoka.jp/soshikiichiran/haikibutsutaisakuka/gyomuannai/2/gomimotikomi/7605.html">12月20日（日）の家庭ごみ持ち込み予約</a></b><small>環境センターの第3日曜午前の持ち込みは、3日前の木曜日までに予約します。</small><span class="kc-left"></span></li>
+<li class="kc-dl" data-date="2026-12-18" data-kosai-until="2026-12-18T23:59:59+09:00"><time class="kc-date" datetime="2026-12-18">12/18</time><span class="kc-tag">窓口</span><b><a href="https://www.city.kosai.shizuoka.jp/kurashi_tetsuzuki/todokede_toroku_shomei/mynumbercard/4400.html">12月22日のマイナンバーカード夜間窓口の予約</a></b><small>希望日の4日前までに予約が必要です。対象の手続きを確認してください。</small><span class="kc-left"></span></li>
+<li class="kc-dl" data-date="2026-12-28" data-cutoff="2026-12-28T17:15:00+09:00" data-kosai-until="2026-12-28T17:15:00+09:00"><time class="kc-date" datetime="2026-12-28">12/28</time><span class="kc-tag">奨励金</span><b><a href="https://www.city.kosai.shizuoka.jp/kosai_saiko/hojoseido/6391.html">住もっか「こさい」定住促進奨励金</a></b><small>経過措置は17時15分で終了。必要書類をすべてそろえて申請してください。延長はありません。</small><span class="kc-left"></span></li>
+<li class="kc-dl" data-date="2026-12-28" data-cutoff="2026-12-28T17:15:00+09:00" data-kosai-until="2026-12-28T17:15:00+09:00"><time class="kc-date" datetime="2026-12-28">12/28</time><span class="kc-tag">窓口</span><b><a href="https://www.city.kosai.shizuoka.jp/shiseijoho/chosha_shisetsuannai/7539.html">市役所の年内の通常開庁最終日</a></b><small>12月29日〜1月3日は閉庁です。婚姻・出生・死亡などの戸籍届は閉庁中も市役所守衛室で受け付けます。</small><span class="kc-left"></span></li>
+<li class="kc-dl" data-date="2026-12-31" data-kosai-until="2026-12-31T23:59:59+09:00"><time class="kc-date" datetime="2026-12-31">12/31</time><span class="kc-tag">寄附</span><b><a href="https://www.city.kosai.shizuoka.jp/soshikiichiran/kanko/1_1/9388.html">湖西市へのふるさと納税のキャッシュレス決済</a></b><small>クレジットカードなどは12月31日までに決済完了が必要です。現金書留は28日必着、市役所の窓口は28日正午までです。</small><span class="kc-left"></span></li>
+<li class="kc-dl" data-date="2027-01-04" data-kosai-until="2027-01-04T23:59:59+09:00"><time class="kc-date" datetime="2027-01-04">01/04</time><span class="kc-tag">市税</span><b><a href="https://www.city.kosai.shizuoka.jp/material/files/group/5/R8noukiitiran.pdf">国民健康保険税 第6期（PDF）</a></b><small>納税通知書で税目と期別を確認してください。</small><span class="kc-left"></span></li>
+<li class="kc-dl" data-date="2027-01-10" data-kosai-until="2027-01-10T23:59:59+09:00"><time class="kc-date" datetime="2027-01-10">01/10</time><span class="kc-tag">寄附</span><b><a href="https://www.city.kosai.shizuoka.jp/soshikiichiran/kanko/1_1/9388.html">湖西市へのワンストップ特例申請</a></b><small>郵送は1月10日までに湖西市に届くように発送してください。</small><span class="kc-left"></span></li>
+<li class="kc-dl" data-date="2027-01-14" data-kosai-until="2027-01-14T23:59:59+09:00"><time class="kc-date" datetime="2027-01-14">01/14</time><span class="kc-tag">ごみ</span><b><a href="https://www.city.kosai.shizuoka.jp/soshikiichiran/haikibutsutaisakuka/gyomuannai/2/gomimotikomi/7605.html">1月17日（日）の家庭ごみ持ち込み予約</a></b><small>環境センターの第3日曜午前の持ち込みは、3日前の木曜日までに予約します。</small><span class="kc-left"></span></li>
+<li class="kc-dl" data-date="2027-01-20" data-kosai-until="2027-01-20T23:59:59+09:00"><time class="kc-date" datetime="2027-01-20">01/20</time><span class="kc-tag">保育</span><b><a href="https://www.city.kosai.shizuoka.jp/kosodate_kyoiku/kosodate/yochien_hoikuen/1/16525.html">4月入園の認可保育施設・2次募集</a></b><small>1月13日から1月20日必着。窓口・郵送・電子申請を利用できます。</small><span class="kc-left"></span></li>
+<li class="kc-dl" data-date="2027-02-01" data-kosai-until="2027-02-01T23:59:59+09:00"><time class="kc-date" datetime="2027-02-01">02/01</time><span class="kc-tag">市税</span><b><a href="https://www.city.kosai.shizuoka.jp/material/files/group/5/R8noukiitiran.pdf">市県民税 第4期・国民健康保険税 第7期（PDF）</a></b><small>納税通知書で税目と期別を確認してください。</small><span class="kc-left"></span></li>
+<li class="kc-dl" data-date="2027-03-01" data-kosai-until="2027-03-01T23:59:59+09:00"><time class="kc-date" datetime="2027-03-01">03/01</time><span class="kc-tag">市税</span><b><a href="https://www.city.kosai.shizuoka.jp/material/files/group/5/R8noukiitiran.pdf">固定資産税・都市計画税 第4期、国民健康保険税 第8期（PDF）</a></b><small>納税通知書で税目と期別を確認してください。</small><span class="kc-left"></span></li>
+<li class="kc-dl" data-date="2027-03-15" data-kosai-until="2027-03-15T23:59:59+09:00"><time class="kc-date" datetime="2027-03-15">03/15</time><span class="kc-tag">国税</span><b><a href="https://www.nta.go.jp/taxes/nozei/cashless/pdf/0026010-010-08.pdf#page=13">令和8年分の所得税・復興特別所得税の納期限（PDF）</a></b><small>確定分の納期限です。口座振替の振替日とは異なります。</small><span class="kc-left"></span></li>
+<li class="kc-dl" data-date="2027-03-31" data-kosai-until="2027-03-31T23:59:59+09:00"><time class="kc-date" datetime="2027-03-31">03/31</time><span class="kc-tag">市税</span><b><a href="https://www.city.kosai.shizuoka.jp/material/files/group/5/R8noukiitiran.pdf">国民健康保険税 第9期（PDF）</a></b><small>納税通知書で税目と期別を確認してください。</small><span class="kc-left"></span></li>
+</ol>
+<p id="kc-none" hidden>掲載した日程はすべて終了しました。新しい日程は市の案内でご確認ください。</p>
+<p><a href="https://www.city.kosai.shizuoka.jp/">湖西市の新着情報</a> ／ <a href="https://www.city.kosai.shizuoka.jp/soshikiichiran/zeimuka/gyomuannai/3/2106.html">市税の納期限一覧</a> ／ <a href="https://www.city.kosai.shizuoka.jp/soshikiichiran/zeimuka/gyomuannai/4/4/7660.html">償却資産の申告</a></p>
+</section>
+<section class="kc-box">
+<h2>相続の手続きはいつまで？</h2>
+<p>次の期限は原則です。申告の必要性や起算日は個別の事情によって異なります。</p>
 <ul class="kc-links">
-<li><b>相続放棄</b>：相続を知った日から3か月以内（家庭裁判所）</li>
-<li><b>準確定申告</b>：亡くなった方の所得の申告は4か月以内</li>
-<li><b>相続税の申告</b>：亡くなった日の翌日から10か月以内</li>
-<li><b>相続登記</b>：不動産の相続を知った日から3年以内（義務）</li>
+<li><a href="https://www.courts.go.jp/saiban/syurui/syurui_kazi/kazi_06_25/index.html">相続放棄・期間の伸長（裁判所）</a><br>自分が相続人になったことを知った時から3か月以内。判断が難しい場合は家庭裁判所への期間伸長の申立ても確認してください。</li>
+<li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2022.htm">準確定申告（国税庁）</a><br>申告が必要な場合、相続の開始を知った日の翌日から4か月以内に申告と納税をします。</li>
+<li><a href="https://www.keisan.nta.go.jp/oshirase/sozoku/yohihantei/goriyomae/shinkokukigen.html">相続税の申告（国税庁）</a><br>申告が必要な場合、相続の開始を知った日の翌日から10か月以内です。</li>
+<li><a href="https://www.moj.go.jp/MINJI/minji05_00599.html">相続登記（法務省）</a><br>相続で不動産を取得したことを知った日から3年以内です。2024年4月より前の相続で当時すでに取得を知っていた場合、原則2027年3月31日が期限です。</li>
 </ul>
-<p class="kc-note">実家の名義や空き家をどうするか迷ったら、期限が来る前に順番を整理しておくと慌てません。</p>
+<p><a href="/checklist/inheritance/">相続の準備を確認する →</a>　<a href="/life/end-of-life/inherited-house/">親の家の名義と片付け →</a></p>
 </section>
 
 <div class="kc-bm"><b><span aria-hidden="true">🔖</span> このページをブックマーク</b><br>スマホはブラウザの「共有」→「ホーム画面に追加」で、ごみの日をアプリのように開けます。</div>
 
 <h2>あわせて見る</h2>
 <ul class="kc-links"><li><a href="/life/start-living/garbage-sorting-calendar/">ごみの分別・収集日カレンダー</a></li><li><a href="/life/health-medical/night-holiday-medical/">夜間・休日の医療</a></li></ul>
-<p class="kc-note">最終確認日：2026/12/02 ／ 本ページは公式情報への入口を整理したものです。収集日・当番医・締切の最新情報は必ず公式ページで確認してください。</p>
-<script>
-(function(){
-var KEY='kc-district-kosai',sel=document.getElementById('kc-district'),btn=document.getElementById('kc-open');
-function sync(){btn.href=sel.value;}
-try{var v=localStorage.getItem(KEY);if(v){for(var i=0;i<sel.options.length;i++)if(sel.options[i].value===v)sel.selectedIndex=i;}}catch(e){}
-sync();sel.addEventListener('change',function(){sync();try{localStorage.setItem(KEY,sel.value);}catch(e){}});
-var now=new Date(),today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
-var wd='日月火水木金土'.charAt(today.getDay());
-document.getElementById('kc-today').textContent='今日は '+(today.getMonth()+1)+'月'+today.getDate()+'日（'+wd+'）。'+(today.getDay()===0||today.getDay()===6?'休日の受診は当番医を確認してから。':'ごみ出しは公式カレンダーで今日の品目を確認。');
-var first=true;
-document.querySelectorAll('.kc-dl').forEach(function(li){
- var p=li.getAttribute('data-date').split('-'),d=new Date(+p[0],+p[1]-1,+p[2]),n=Math.round((d-today)/864e5),o=li.querySelector('.kc-left');
- if(n<0){li.classList.add('kc-past');o.textContent='締切済み';}
- else{o.textContent=n===0?'今日が締切':'あと'+n+'日';if(first){li.classList.add('kc-next');first=false;}}
-});
-})();
-</script>
+<p class="kc-note">収集日・休日当番医の案内・掲載期限の確認日：2026/12/12 ／ 本ページは公式情報への入口を整理したものです。収集日・当番医・締切の最新情報は必ず公式ページで確認してください。</p>
+<script type="module" src="/assets/kosai-calendar.mjs?v=20261212"></script>
 </div></main><!-- PART:footer:START --><style>.enshu-footer .wrap{display:grid;grid-template-columns:2fr 1fr 1.4fr;gap:18px}.enshu-footer h2,.enshu-footer h3{border:0;padding:0;margin:0 0 8px;color:#fff;font-size:16px}.enshu-footer p{margin:0 0 8px}.enshu-footer ul{list-style:none;margin:0;padding:0}.enshu-footer li{margin:4px 0}.enshu-footer a,.enshu-footer li{display:flex;align-items:center;gap:.2rem}.footer-emoji{display:inline-flex;align-items:center;justify-content:center;line-height:1;flex:0 0 auto;font-size:1rem;margin-right:.35rem}.footer-favicon{display:inline-block;width:13px;height:13px;vertical-align:middle;margin-left:4px;border-radius:2px}@media(max-width:720px){.enshu-footer .wrap{grid-template-columns:1fr}}</style>
 <!-- managed-footer:start -->
 <footer class="fgo-managed-footer" data-managed-footer="true" data-generated-at="2026-08-24">

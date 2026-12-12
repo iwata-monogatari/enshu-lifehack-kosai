@@ -1,15 +1,24 @@
-// 磐田ライフハック 検索スコアリング（構造化キーワード方式）
+// 湖西ライフハック 検索スコアリング（構造化キーワード方式）
 // title/synonyms/category/lead のみを対象にし、本文全文は評価しない。
 // ブラウザ（search-app.js）と Node（scripts/test-search.mjs）の双方から同一ロジックを import する。
 
 const WEIGHTS = { title: 3.0, synonyms: 2.5, category: 1.5, lead: 0.5 };
 const SHORT_QUERY_MAX = 4;
 
+const readings = new Map(Object.entries({
+  あきや: '空き家', 空家: '空き家', そうぞく: '相続', じゅうみんひょう: '住民票',
+  かいご: '介護', としょかん: '図書館', ほいくえん: '保育園', ひっこし: '引っ越し',
+  ごみの日程: 'ごみの日', ごみしゅうしゅう: 'ごみ収集', そだいごみ: '粗大ごみ',
+  きょうのごみ: '今日のごみ', あしたのごみ: '明日のごみ'
+}));
+
 export function normalizeQuery(text) {
-  return (text || '')
-    .toLowerCase()
-    .replace(/\s+/g, '')
-    .replace(/[・、，,／/]/g, '');
+  const normalized = (text || '').normalize('NFKC').toLowerCase()
+    .replace(/[ァ-ヶ]/g, c => String.fromCharCode(c.charCodeAt(0) - 96))
+    .replace(/[\s・、，,／/？?。]/g, '')
+    .replace(/^湖西市の?(?=.{2})/u, '')
+    .replace(/引越し?/g, '引っ越し');
+  return readings.get(normalized) ?? normalized;
 }
 
 function fieldMatchScore(fieldText, compactQuery, weight, allowNgram) {
@@ -39,7 +48,7 @@ function fieldMatchScore(fieldText, compactQuery, weight, allowNgram) {
  * @param {string} rawQuery
  */
 export function scoreItem(item, rawQuery) {
-  const compact = normalizeQuery(rawQuery);
+  const compact = normalizeQuery(rawQuery.slice(0, 80));
   if (!compact) return 0;
   const isShort = compact.length <= SHORT_QUERY_MAX;
 
@@ -63,8 +72,17 @@ export function scoreItem(item, rawQuery) {
 export function searchTopics(items, rawQuery, opts = {}) {
   const limit = opts.limit ?? 8;
   const threshold = opts.threshold ?? 1.0;
+  const terms = [...new Set(rawQuery.slice(0, 80).split(/[\s　]+/).map(normalizeQuery)
+    .filter(t => t && t !== '湖西市' && t !== '湖西'))].slice(0, 5);
   return items
-    .map((item) => ({ item, score: scoreItem(item, rawQuery) }))
+    .map(item => {
+      let score = scoreItem(item, rawQuery);
+      if (terms.length > 1) {
+        const fields = [item.title, ...item.synonyms, item.lead].map(normalizeQuery);
+        if (terms.every(t => fields.some(f => f.includes(t)))) score += 9;
+      }
+      return { item, score };
+    })
     .filter((r) => r.score >= threshold)
     .sort((a, b) => b.score - a.score)
     .slice(0, limit)

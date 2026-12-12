@@ -61,3 +61,9 @@ python scripts/check_official_links.py
 ## トップの写真館・富士ヶ丘サービス相談案内（2026-11-19）
 
 `parts/community-links.html` がトップページの案内の原本です。`index.html` の `PART:community-links` マーカーへ同期してください。写真館は実在する市町だけに掲載し、他市町の館をその市町の写真館として表示しません。実家カルテと介護相談は市町別UTM・クリック計測付きです。行政案内・既存のガイド・各自治体公式へのリンクを保持してください。相談写真は運営会社の既存サイトに掲載された写真です。
+
+## 湖西版の更新と確認（2026-12-12）
+
+- トップの検索・写真は `parts/home-hero.html`、カテゴリ別の短い見出しは `data/categories.json` で管理します。`node scripts/build-index-accordion.mjs` のあと、`node scripts/build-search-index.mjs` で検索にも反映します。
+- `data/current-updates.json` の `home` で一覧掲載を、`quick` で冒頭に出す短い見出しを指定します。期限がある場合は `expires` に日本時間の終了日時（例 `2026-12-28T17:15:00+09:00`）を記録します。`python scripts/refresh_current_information.py` でトップと関連する手続きの本文を更新できます。配信時には終了した項目を取り除きます。新しい日程や変更の取得には公式発表の確認が必要です。
+- 家庭ごみの収集予定は `assets/kosai-calendar.mjs` で2026年12月から2027年3月までを扱います。新しい年度の市公式収集表を確認後、月別の収集日、`kurashi-calendar/index.html` の地域区分・PDFと表示期間、`scripts/test-calendar.mjs` の照合データを同時に更新します。`node scripts/test-calendar.mjs` で両地区の各月の品目順と休止日を確認します。範囲外は公式カレンダーへ案内します。

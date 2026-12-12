@@ -343,16 +343,16 @@
       "phone": "053-576-4351",
       "address": "湖西市吉美3219-1",
       "category": "文化・図書館",
-      "checked_at": "2026-11-21",
+      "checked_at": "2026-12-12",
       "id": "facility-22",
       "sources": [
         {
-          "label": "湖西市の施設一覧",
-          "url": "https://www.city.kosai.shizuoka.jp/shiseijoho/chosha_shisetsuannai/3322.html"
+          "label": "湖西市立図書館｜開館カレンダーとお知らせ",
+          "url": "https://www.lib.kosai.shizuoka.jp/"
         },
         {
-          "url": "https://www.lib.kosai.shizuoka.jp/",
-          "label": "図書館公式：サーバー障害のお知らせ・問い合わせ先"
+          "label": "湖西市の施設一覧",
+          "url": "https://www.city.kosai.shizuoka.jp/shiseijoho/chosha_shisetsuannai/3322.html"
         },
         {
           "url": "https://www.iw.licsre-saas.jp/kosai/webopac/index.do",
@@ -360,7 +360,7 @@
         }
       ],
       "details": [
-        "2026年11月21日確認時点で図書館ウェブサイトはサーバー障害中。蔵書検索・予約は別のOPACで利用できます。開館・利用案内は各館へお問い合わせください。"
+        "開館時間は9時30分〜18時30分です。休館日・特別整理日は図書館の開館カレンダーで確認できます。"
       ]
     },
     {
@@ -368,16 +368,16 @@
       "phone": "053-594-3155",
       "address": "新居町新居250-5",
       "category": "文化・図書館",
-      "checked_at": "2026-11-21",
+      "checked_at": "2026-12-12",
       "id": "facility-23",
       "sources": [
         {
-          "label": "湖西市の施設一覧",
-          "url": "https://www.city.kosai.shizuoka.jp/shiseijoho/chosha_shisetsuannai/3322.html"
+          "label": "湖西市立図書館｜開館カレンダーとお知らせ",
+          "url": "https://www.lib.kosai.shizuoka.jp/"
         },
         {
-          "url": "https://www.lib.kosai.shizuoka.jp/",
-          "label": "図書館公式：サーバー障害のお知らせ・問い合わせ先"
+          "label": "湖西市の施設一覧",
+          "url": "https://www.city.kosai.shizuoka.jp/shiseijoho/chosha_shisetsuannai/3322.html"
         },
         {
           "url": "https://www.iw.licsre-saas.jp/kosai/webopac/index.do",
@@ -385,7 +385,7 @@
         }
       ],
       "details": [
-        "2026年11月21日確認時点で図書館ウェブサイトはサーバー障害中。蔵書検索・予約は別のOPACで利用できます。開館・利用案内は各館へお問い合わせください。"
+        "開館時間は9時30分〜18時30分です。休館日・特別整理日は図書館の開館カレンダーで確認できます。"
       ]
     },
     {
@@ -807,7 +807,6 @@
       "address": "湖西市大知波（所在地・入口は公式地図参照）",
       "phone": "053-576-4793",
       "details": [
-        "2026年12月4日は清掃のため、作業終了予定の16時頃までトイレ・手洗い場等を使用できません。",
         "2024年4月以降、バーベキュー・キャンプは利用できません。体験講座等の活動は行為許可が必要です。"
       ],
       "sources": [
@@ -816,7 +815,7 @@
           "url": "https://www.city.kosai.shizuoka.jp/shiseijoho/chosha_shisetsuannai/3564.html"
         }
       ],
-      "checked_at": "2026-11-21"
+      "checked_at": "2026-12-12"
     },
     {
       "id": "himawari",

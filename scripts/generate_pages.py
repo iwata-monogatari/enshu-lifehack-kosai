@@ -79,6 +79,18 @@ def update_date(day):
     return f'{year}年{month}月{day}日'
 
 
+def expiry_attr(item):
+    """Absolute expiry from the ledger, independent of server or visitor timezone."""
+    stamp = item.get('expires')
+    if not stamp:
+        return ''
+    from datetime import datetime
+    dt = datetime.fromisoformat(stamp)
+    if dt.tzinfo is None:
+        raise ValueError('Missing timezone: ' + stamp)
+    return f' data-kosai-until="{esc(stamp)}"'
+
+
 def current_updates_html(href):
     """確認した変更だけを、元の本文全体の確認日と区別して表示する。"""
     path = ROOT / 'data' / 'current-updates.json'
@@ -97,9 +109,14 @@ def current_updates_html(href):
         links = ''.join(f'<a class="official-link" href="{esc(s["url"])}" target="_blank" rel="noopener">{esc(s["label"])}</a>' for s in item['sources'])
         date = item.get('checked_at', data['checked_at'])
         item_date = f'<p class="mini">確認日：<time datetime="{esc(date)}">{update_date(date)}</time></p>' if show_item_dates else ''
-        cards.append(f'<article class="current-update"><h3>{esc(item["title"])}</h3>{item_date}{paragraphs}{links}</article>')
+        cards.append(f'<article class="current-update"{expiry_attr(item)}><h3>{esc(item["title"])}</h3>{item_date}{paragraphs}{links}</article>')
     heading = '手続き・利用前の最新案内' if show_item_dates else checked_label+'に確認した変更・案内'
-    return f'<section class="current-updates" aria-label="更新した情報"><h2>{heading}</h2><p class="mini">以下の項目を公式情報と照合しました。各制度の対象条件や受付状況は、リンク先でご確認ください。</p>{"".join(cards)}</section>'
+    if any(i['id'] == 'garbage-year-end' for i in items):
+        cards.insert(0, '<p><a class="btn" href="/kurashi-calendar/#kc-gomi">地区を選んで今日と次回のごみ収集を調べる →</a></p>')
+    intro = '以下の項目を公式情報と照合しました。各制度の対象条件や受付状況は、リンク先でご確認ください。'
+    if all(i.get('expires') for i in items):
+        intro = '日程や受付状況は<a href="https://www.city.kosai.shizuoka.jp/">湖西市公式サイト</a>でもご確認ください。'
+    return f'<section class="current-updates" aria-label="更新した情報"><h2>{heading}</h2><p class="mini">{intro}</p>{"".join(cards)}</section>'
 
 
 def real_cards_html(cards):
@@ -217,11 +234,25 @@ def related_links_html(item, category_items):
     return "".join(links)
 
 
-def cv_block_html(city):
+KARTE_TOPICS = {
+    'sell-house', 'vacant-house', 'clean-parents-house', 'inherited-house',
+    'house-became-vacant', 'inherited-vacant-house', 'vacant-house-consultation',
+}
+
+
+def cv_block_html(city, href=''):
     cv = city.get("cv", {})
     if not cv.get("kaigo_lead") and not cv.get("fudosan_link"):
         return ""
     cards = []
+    topic = href.rstrip('/').split('/')[-1]
+    if cv.get('fudosan_link') and topic in KARTE_TOPICS:
+        cards.append(
+            '<div class="company-card"><h3>湖西市の実家を売るか、残すか迷ったら</h3>'
+            '<p>富士ヶ丘サービスの無料の「実家カルテ」で、価格の目安や名義、道路などの確認事項を整理できます。売却を決める前でも、遠方のご家族からでもご相談いただけます。</p>'
+            '<a class="official-link" href="https://fudosan.atawi.link/karte/?area=%E6%B9%96%E8%A5%BF%E5%B8%82&amp;utm_source=kosai_lifehack&amp;utm_medium=referral&amp;utm_campaign=city_support'
+            f'&amp;utm_content={topic}" data-track-click="kosai_guide_karte">実家カルテの見本と申込方法を見る →</a></div>'
+        )
     if cv.get("kaigo_lead") or cv.get("fudosan_link"):
         cards.append(
             '<div class="company-card"><h3>介護・住まいの相談</h3>'
@@ -230,9 +261,11 @@ def cv_block_html(city):
         )
     if not cards:
         return ""
+    title = '運営会社の相談窓口（民間サービス）' if len(cards) > 1 else '迷ったときの相談先'
+    grid = ' style="grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))"' if len(cards) > 1 else ''
     return (
-        '<div class="company-strip"><h2 class="sec" style="margin-top:0">迷ったときの相談先</h2>'
-        f'<div class="company-grid">{"".join(cards)}</div></div>'
+        f'<div class="company-strip"><h2 class="sec" style="margin-top:0">{title}</h2>'
+        f'<div class="company-grid"{grid}>{"".join(cards)}</div></div>'
     )
 
 
@@ -301,7 +334,7 @@ def render_page(item, city, category_items, content_map):
 {rich_html}
 <h2 class="sec">公式窓口・確認先</h2><div class="official">{facts_html(item.get('facts'))}{sources_html(item.get('sources_kosai'), city_name)}</div>
 <h2 class="sec">あわせて確認したい{esc(category)}のリンク</h2><div class="official">{related_links_html(item, category_items)}</div>
-{cv_block_html(city)}
+{cv_block_html(city, item['href'])}
 <section class="feedback-box" id="feedback"><h2 class="sec" style="margin-top:0">これで解決しそうですか？</h2><p class="mini" style="margin:0 0 10px">いただいた反応は、ページ改善のためだけに使います。お名前や連絡先は取得しません。</p><div class="fb-actions"><button type="button" class="fb-btn" data-feedback="solved">解決しそう</button><button type="button" class="fb-btn" data-feedback="still_worried">まだ不安</button><button type="button" class="fb-btn" data-feedback="could_not_find">探している情報がなかった</button></div><p class="fb-thanks">ありがとうございました。いただいた声は今後のページ改善に役立てます。</p></section>
 <p class="verified">最終確認日：{esc(verified_date)} ／ 本ページは公式情報を整理したものです。最新・正確な情報は必ず{esc(city_name)}公式ページで確認してください。</p>
 </div></main><!-- PART:footer:START --><!-- PART:footer:END -->

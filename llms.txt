@@ -17,7 +17,7 @@
 - [湖西に出かける方へ](https://kosai.enshu-lifehack.com/for-visitors/): 観光、公共施設、公園、移動、急な体調不良の確認先をひとつの入口から探せます。
 - [湖西の暮らしガイドを探す](https://kosai.enshu-lifehack.com/guides/): 住所・税金・子育て・介護・住まい・防災まで、公開済みの詳細ガイドを横断して探せます。
 - [湖西の施設・窓口を探す](https://kosai.enshu-lifehack.com/kosai-directory/): 行政・福祉、文化・観光、図書館、公園、スポーツ施設の所在地・電話・利用案内を検索できます。
-- [湖西市のごみ・暮らしカレンダー｜地区別ごみの日・休日当番医・締切](https://kosai.enshu-lifehack.com/kurashi-calendar/): 湖西市の地区別のごみの日、休日当番医、給付金や手続きの締切を1ページに。地区を選ぶと公式の収集カレンダーが開き、締切までの残り日数も表示します。
+- [湖西市のごみ・暮らしカレンダー｜地区別ごみの日・休日当番医・締切](https://kosai.enshu-lifehack.com/kurashi-calendar/): 湖西市の町名を選ぶとA地区・B地区別に今日と次回のごみ収集品目を表示。公式の収集表、休日救急当番医・当番薬局、申請・納税の締切も確認できます。
 - [質問から探す湖西の暮らし](https://kosai.enshu-lifehack.com/questions/): 制度名がわからないときも、質問や回答の言葉から手続き・相談先を探せます。
 - [利用規約](https://kosai.enshu-lifehack.com/terms/): 湖西ライフハック(運営: 富士ヶ丘サービス株式会社)の利用規約です。著作権、無断転載・複製の禁止、免責事項を定めています。
 

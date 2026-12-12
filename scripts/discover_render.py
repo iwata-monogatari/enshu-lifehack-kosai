@@ -46,20 +46,23 @@ def japanese_date(day):
  year, month, date = map(int, day.split('-'))
  return f'{year}年{month}月{date}日'
 
+from generate_pages import expiry_attr
+
 def story_notices(slug, updates):
  items = [item for item in updates['items'] if slug in item.get('discover', ())]
  if not items:
   return ''
- return '<aside class="story-now" aria-label="訪問前の最新案内"><h2>訪問前の最新案内</h2>'+''.join(
-  f'<h3>{escape(item["title"])}</h3><p>{escape(item["discover_summary"])}</p>'
+ outer = max(items, key=lambda i:i['expires']) if all(i.get('expires') for i in items) else {}
+ return f'<aside class="story-now"{expiry_attr(outer)} aria-label="訪問前の最新案内"><h2>訪問前の最新案内</h2>'+''.join(
+  f'<div{expiry_attr(item)}><h3>{escape(item["title"])}</h3><p>{escape(item["discover_summary"])}</p>'
   +'<ul>'+''.join(f'<li><a href="{escape(src["url"])}">{escape(src["label"])}</a></li>' for src in item['sources'])+'</ul>'
-  +f'<p class="mini">確認日：<time datetime="{escape(item["checked_at"])}">{escape(item["checked_at"])}</time></p>'
+  +f'<p class="mini">確認日：<time datetime="{escape(item["checked_at"])}">{escape(item["checked_at"])}</time></p></div>'
   for item in items)+'</aside>'
 
 def discover_notices(updates):
  items = [item for item in updates['items'] if item.get('discover')]
  links = ''.join(
-  f'<li>{escape(item["discover_summary"])} <a href="/discover/{escape(item["discover"][0])}/">詳しい案内</a></li>'
+  f'<li{expiry_attr(item)}>{escape(item["discover_summary"])} <a href="/discover/{escape(item["discover"][0])}/">詳しい案内</a></li>'
   for item in items)
  day = updates.get('updated_at', updates['checked_at'])
  return f'<aside class="story-now"><h2>お出かけ前の最新情報</h2><ul>{links}</ul><p class="mini">更新日：<time datetime="{escape(day)}">{escape(day)}</time></p></aside>'
@@ -122,8 +125,8 @@ def build(g):
  body+='<section><h2>訪問の準備と暮らしの情報</h2>'+g.cards([('/kosai-directory/','施設の所在地・連絡先','住所や電話、利用条件を施設名で検索。'),('/for-visitors/','移動・駐車・出発前の確認','公共交通と気象・避難の確認先へ。'),('/hub/enjoy/','公園・文化・地域活動','施設予約や暮らしのガイドも確認。')])+'</section>'
  enrich('/discover/','湖西の観光・歴史・地域情報','新居・白須賀の宿場、寺社と古代遺跡、豊田佐吉、浜名湖・湖西連峰、食と祭り。湖西を深く知る読み物と、訪問前に役立つ案内を探せます。',body,icon='🌿',synonyms=['観光','歴史','地域情報','記事一覧'])
  home=g.ROOT/'index.html';s=home.read_text(encoding='utf-8')
- s=re.sub(r'<!-- DISCOVER:START -->.*?<!-- DISCOVER:END -->','',s,flags=re.S)
  featured=['arai-sekisho','sakichi-toyoda','kosai-food']
  block='<section class="home-discover"><p class="eyebrow">観光・歴史・地域の読み物</p><h2>湖西のことを、もっと知る</h2><p>宿場の面影、山寺の遺跡、発明家の足跡、湖と海が育てた食。場所の背景まで読める記事をまとめました。</p>'+g.cards([(url(by[k]),by[k]['title'],by[k]['lead']) for k in featured])+'<p class="all-tools-link"><a href="/discover/">観光・歴史・地域情報の記事一覧へ →</a></p><p><a href="/discover/kosai-old-photos/">昔の写真・空中写真・地図の探し方</a>では、'+album_link('/','湖西懐かし写真館','home')+'の写真を新居・鷲津などの場所と年代で見比べられます。</p></section>'
- pos=s.index('<section id="category-links"');s=s[:pos]+'<!-- DISCOVER:START -->'+block+'<!-- DISCOVER:END -->'+s[pos:];home.write_text(s,encoding='utf-8',newline='\n')
+ s=re.sub(r'<!-- DISCOVER:START -->.*?<!-- DISCOVER:END -->',lambda _: '<!-- DISCOVER:START -->'+block+'<!-- DISCOVER:END -->',s,flags=re.S)
+ home.write_text(s,encoding='utf-8',newline='\n')
  return len(data)

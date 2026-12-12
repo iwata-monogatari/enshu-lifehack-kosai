@@ -232,7 +232,12 @@ export async function withNetwork(context, next) {
   if (request.method!=='GET' || response.status!==200 || !response.headers.get('content-type')?.includes('text/html')) return response;
   if (typeof HTMLRewriter==='undefined') return response;
   let present = false;
+  const now = Date.now();
   const result = legacyFooterRewriter(new HTMLRewriter(), directory)
+    .on('[data-kosai-until]', {element(el) {
+      // Dated notices must expire for crawlers and visitors without JavaScript too.
+      if (Date.parse(el.getAttribute('data-kosai-until')) <= now) el.remove();
+    }})
     .on('#atawi-network-directory',{element(){present=true;}})
     .on('head',{element(el){el.append(`<link rel="stylesheet" href="${CSS_PATH}">`,{html:true});}})
     .on('footer a[href]',{element(el){
