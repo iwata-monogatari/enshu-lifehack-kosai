@@ -1,0 +1,124 @@
+/* Lake Hamana / New Year 2027. Scope the seasonal design to this guide. */
+body.events27:not(.hub) {background:#f8f7f2;color:#183347}
+body.events27:not(.hub) :is(header.site,.disclaimer,main)>.wrap {max-width:1120px;padding-inline:24px}
+body.events27:not(.hub) main {padding:0 0 48px}
+#kosai-events {--ink:#12344c;--red:#ae3d27;--line:#d3dcd9;--teal:#116365;--paper:#fffefa;font-size:16px;line-height:1.76}
+#kosai-events [hidden] {display:none!important}
+#kosai-events :where(section,article){scroll-margin-top:14px}
+#kosai-events :is(h1,h2,h3,p,dl,dd){margin:0}
+#kosai-events h2{font-size:21px;letter-spacing:.025em;line-height:1.45}
+#kosai-events a{color:#005c7c;text-decoration:underline;text-decoration-color:#9cbcc5;text-underline-offset:4px}
+#kosai-events a:hover{text-decoration-color:currentColor}
+#kosai-events :is(a,button):focus-visible{outline:3px solid #147dae;outline-offset:3px}
+.ev-trail{display:flex;gap:10px;flex-wrap:wrap;padding:13px 0;font-size:13px}
+.ev-trail span{color:#839599}
+.ev-cover{display:grid;grid-template-columns:43% 57%;align-items:center;background:#fff9ec;border:1px solid #e0dad0;border-radius:16px;overflow:hidden}
+.ev-cover img{display:block;width:100%;height:100%;object-fit:cover;object-position:52% 54%}
+.ev-copy{padding:clamp(18px,2.3vw,34px)}
+.ev-season{display:flex;align-items:center;gap:9px;letter-spacing:.12em;font:700 16px/1.5 Georgia,serif;color:var(--red)}
+.ev-season i{display:block;width:30px;height:16px;border-bottom:2px solid currentColor;background:radial-gradient(circle at 50% 100%,#db592e 9px,transparent 10px)}
+#kosai-events h1{font-family:"Yu Mincho","Hiragino Mincho ProN","Noto Serif JP",serif;font-size:clamp(26px,3.4vw,39px);line-height:1.32;color:var(--ink);letter-spacing:.015em;margin:10px 0}
+#kosai-events .ev-range{color:var(--red);font-size:clamp(14px,1.52vw,17px);font-weight:750}
+#kosai-events .lead{font-size:15px;line-height:1.78;color:#314c58;margin-top:10px}
+#kosai-events #ev-ended{background:#faebd8;padding:16px;margin-top:15px}
+#kosai-events button{font:inherit;background:#fff;color:var(--ink);border:1px solid #bfcece;line-height:1.3;cursor:pointer;touch-action:manipulation;font-weight:650}
+#kosai-events button:hover{border-color:var(--teal);background:#f1f9f9}
+.ev-choose{margin:22px 0}
+.ev-bar,.ev-heading,.ev-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.ev-bar h2{display:flex;gap:9px;align-items:center}
+.ev-bar svg{color:var(--red);width:23px;height:23px}
+#kosai-events .ev-all{padding:7px 17px;border-radius:8px;font-size:14px;min-height:38px}
+.ev-days{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:6px;margin:10px 0 15px}
+#kosai-events .ev-days button{border-radius:9px;min-height:62px;padding:6px 0;display:grid;align-content:center;place-items:center;gap:3px;font-size:13px;font-variant-numeric:tabular-nums}
+.ev-days b{font-size:17px;letter-spacing:.01em}
+#kosai-events .ev-days .holiday{color:#ab3424;border-color:#e7c7ba;background:#fff5ed}
+#kosai-events .ev-days .sat{color:#096190;background:#eff7fb;border-color:#bed8e6}
+#kosai-events .ev-days [aria-current=date]{position:relative}
+#kosai-events .ev-days [aria-current=date]::before{content:"今日";position:absolute;top:-10px;left:50%;transform:translateX(-50%);font-size:10px;line-height:16px;white-space:nowrap;padding:0 5px;border-radius:4px;background:var(--red);color:#fff}
+#kosai-events .ev-days button[aria-pressed=true],#kosai-events .ev-all[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink);box-shadow:none}
+.ev-genres{display:flex;gap:8px;flex-wrap:wrap}
+#kosai-events .ev-genres button{border-radius:24px;min-height:40px;padding:7px 18px;font-size:15px}
+#kosai-events .ev-genres button[aria-pressed=true]{color:white;border-color:var(--teal);background:var(--teal)}
+.ev-heading{margin:26px 0 14px;border-bottom:2px solid var(--ink);padding-bottom:10px}
+.ev-heading h2 span{font-size:15px;margin-left:6px;color:var(--teal)}
+.ev-heading a{font-size:14px;font-weight:650}
+#kosai-events #ev-empty{padding:26px 12px;background:#fff;text-align:center}
+#kosai-events #ev-reset{color:#005c7c;border:none;text-decoration:underline;padding:10px}
+.ev-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.ev-list article{padding:20px 23px 12px;background:var(--paper);border:1px solid var(--line);border-radius:13px;display:flex;flex-direction:column;min-width:0}
+.ev-top{font-variant-numeric:tabular-nums;font-weight:700}
+.ev-top strong{color:var(--red);font-size:17px}
+.ev-top span{font-size:13px;color:#176362;background:#eaf3ed;border-radius:5px;padding:2px 9px}
+#kosai-events article h3{font-size:21px;line-height:1.47;margin:8px 0 13px;color:var(--ink);letter-spacing:.01em;text-wrap:balance}
+.ev-fact span{text-wrap:balance}
+.ev-fact{display:flex;align-items:flex-start;gap:9px;line-height:1.6;margin-bottom:5px;font-size:15px;font-weight:650}
+.ev-fact svg{flex:none;color:#176869;margin-top:3px}
+#kosai-events article p{margin:8px 0 10px}
+#kosai-events article .ev-hint{color:#475964;font-size:14px;margin:0 0 14px;padding-left:11px;border-left:3px solid #e0b877}
+.ev-sources{display:flex;flex-wrap:wrap;gap:0 20px;border-top:1px solid #dce1dd;margin-top:auto;padding-top:3px}
+.ev-sources a{display:flex;align-items:center;gap:4px;font-size:14px;font-weight:650;min-height:42px}
+#kosai-events .ev-back{text-align:center;margin:20px 0}
+.ev-back a{display:inline-block;padding:9px;font-weight:bold}
+.ev-before{padding:clamp(16px,3vw,32px);border-radius:14px;background:#eaf2f2}
+.ev-before dt{font-size:17px;font-weight:750;margin:18px 0 6px}
+#kosai-events .ev-before dd+dd{margin-top:10px}
+#kosai-events .ev-checked{font-size:14px;margin-top:18px;padding-top:14px;color:#425867;border-top:1px solid #c2d3d5}
+.ev-next{margin-top:28px}
+#kosai-events .ev-next h2{margin-bottom:12px}
+.ev-next a{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:13px 0;border-bottom:1px solid var(--line);font-weight:650}
+.ev-next a:after{content:"→"}
+@media(max-width:940px){
+  .ev-days{grid-template-columns:repeat(7,minmax(0,1fr))}
+  .ev-copy{padding:16px}
+  #kosai-events .lead{font-size:14px;line-height:1.65;margin-top:6px}
+  #kosai-events h1{margin:6px 0}
+  .ev-list{gap:12px}
+  .ev-list article{padding:16px 17px 10px}
+  #kosai-events article h3{font-size:19px}
+  #kosai-events .ev-genres button{padding-inline:14px}
+}
+@media(min-width:741px) and (max-width:1050px){
+  .ev-cover img{object-position:61% 52%}
+  .ev-copy{padding:16px}
+}
+@media(max-width:740px){
+  body.events27:not(.hub) :is(header.site,.disclaimer,main)>.wrap{padding-inline:16px}
+  body.events27:not(.hub) .site .tag{display:none}
+  body.events27:not(.hub) header.site .wrap{padding-block:10px}
+  .ev-cover,.ev-list{grid-template-columns:minmax(0,1fr)}
+  .ev-cover{border-radius:12px}
+  .ev-cover img{aspect-ratio:2.45/1;max-height:250px;height:auto;object-position:50% 60%}
+  .ev-copy{padding:18px 19px}
+  .ev-trail{gap:6px;padding:10px 0;font-size:12px}
+  #kosai-events h1{font-size:clamp(25px,7.85vw,35px);margin:5px 0 6px}
+  #kosai-events .lead{margin-top:6px;font-size:14px}
+  .ev-season{font-size:14px}
+  #kosai-events h2{font-size:18px}
+  .ev-days{gap:10px 5px;margin:12px 0}
+  #kosai-events .ev-days button{min-height:55px;font-size:12px;border-radius:7px}
+  .ev-days b{font-size:15px}
+  .ev-genres{gap:6px}
+  #kosai-events .ev-genres button{font-size:14px;padding:7px 12px}
+  .ev-choose{margin:16px 0}
+  .ev-heading{margin-top:21px}
+  .ev-heading a{font-size:13px}
+  .ev-heading h2 span{font-size:14px;margin-left:1px}
+  #kosai-events article p{font-size:15px}
+  #kosai-events .ev-before{font-size:15px}
+  .ev-sources{gap:0 14px}
+}
+@media(max-width:370px){
+  body.events27:not(.hub) :is(header.site,.disclaimer,main)>.wrap{padding-inline:12px}
+  .ev-copy{padding:14px}
+  .ev-days{column-gap:4px}
+  .ev-days b{font-size:14px;letter-spacing:-.035em}
+  #kosai-events .ev-genres button{padding-inline:10px;font-size:13px}
+  .ev-heading a{font-size:12px}
+  #kosai-events .ev-range{font-size:13px}
+  .ev-top strong{font-size:16px}
+}
+@media print{
+ #kosai-events .ev-choose,.ev-back,.ev-next,.ev-trail,.ev-heading a,footer,#atawi-network-directory{display:none}
+ .ev-list{display:block}
+ .ev-list article{break-inside:avoid;margin-top:8px}
+}

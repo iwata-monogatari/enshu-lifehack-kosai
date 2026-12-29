@@ -107,6 +107,8 @@ def current_updates_html(href):
     for item in items:
         paragraphs = ''.join(f'<p>{esc(p)}</p>' for p in item['paragraphs'])
         links = ''.join(f'<a class="official-link" href="{esc(s["url"])}" target="_blank" rel="noopener">{esc(s["label"])}</a>' for s in item['sources'])
+        if item.get('detail_label') and href != item['pages'][0]:
+            links = f'<a class="official-link" href="{esc(item["pages"][0])}">{esc(item["detail_label"])}</a>' + links
         date = item.get('checked_at', data['checked_at'])
         item_date = f'<p class="mini">確認日：<time datetime="{esc(date)}">{update_date(date)}</time></p>' if show_item_dates else ''
         cards.append(f'<article class="current-update"{expiry_attr(item)}><h3>{esc(item["title"])}</h3>{item_date}{paragraphs}{links}</article>')

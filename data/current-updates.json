@@ -2,6 +2,33 @@
   "checked_at": "2026-11-21",
   "items": [
     {
+      "id": "new-year-events-2027",
+      "title": "湖西市の年末年始イベントカレンダー 2026–2027",
+      "quick": "年末年始のイベントを日付で探す（12/29〜1/11）",
+      "summary": "鷲津駅前のイルミネーション、白須賀の初日の出、新居の浮世絵展など、行きたい日と目的から選べます。",
+      "paragraphs": ["12月29日から1月11日までの催しや初日の出の場所を、日付を選んで探せます。会場や料金、休館日も掲載しています。"],
+      "detail_label": "年末年始のイベントを日付で探す",
+      "sources": [
+        {
+          "url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/kanko/event/20416.html",
+          "label": "湖西市の初日の出スポットと駐車場の注意点"
+        }
+      ],
+      "pages": ["/life/play-out/new-year-events-2027/", "/life/play-out/"],
+      "home": true,
+      "checked_at": "2026-12-29",
+      "expires": "2027-01-12T00:00:00+09:00"
+    },
+    {
+      "id": "hatsumode-hatsuuri-2027",
+      "quick": "初詣・初売り　買い物は2日から",
+      "home": true,
+      "quick_only": true,
+      "pages": ["/life/play-out/hatsumode-hatsuuri-2027/"],
+      "checked_at": "2026-12-23",
+      "expires": "2027-01-11T23:59:59+09:00"
+    },
+    {
       "id": "garbage-year-end",
       "title": "年末年始のごみ収集がない日と持ち込みの予約",
       "paragraphs": [
@@ -707,5 +734,5 @@
       "checked_at": "2026-12-12"
     }
   ],
-  "updated_at": "2026-12-12"
+  "updated_at": "2026-12-29"
 }

@@ -29,5 +29,7 @@
   {"query": "あきや", "expectedHrefIncludesAny": ["/life/housing/vacant-house/"]},
   {"query": "じゅうみんひょう", "expectedHrefIncludesAny": ["/life/start-living/resident-registration/"]},
   {"query": "空き家 売却", "expectedHrefIncludesAny": ["/life/housing/sell-house/"]},
-  {"query": "湖西市の介護相談", "expectedHrefIncludesAny": ["/life/troubles-consult/care-consultation/"]}
+  {"query": "湖西市の介護相談", "expectedHrefIncludesAny": ["/life/troubles-consult/care-consultation/"]},
+  {"query": "年末年始 イベント", "expectedHrefIncludesAny": ["/life/play-out/new-year-events-2027/"]},
+  {"query": "鷲津駅 イルミネーション", "expectedHrefIncludesAny": ["/life/play-out/new-year-events-2027/"]}
 ]

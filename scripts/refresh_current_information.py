@@ -18,7 +18,7 @@ def home_updates_html(updates):
     last = updates.get('updated_at', updates['checked_at'])
     cards = []
     for item in updates['items']:
-        if not item.get('home'):
+        if not item.get('home') or item.get('quick_only'):
             continue
         day = item.get('checked_at', updates['checked_at'])
         source = item['sources'][0]
@@ -38,6 +38,8 @@ def main():
     ledger,city=load(); content=load_content_map(); changed=[]
     boundary='<h2 class="sec">あわせて確認したい'
     for item in ledger:
+        if item.get('render_mode') == 'manual':
+            continue
         path=ROOT/item['href'].strip('/')/'index.html'
         old=path.read_text(encoding='utf-8')
         rendered,_=render_page(item,city,[i for i in ledger if i['category']==item['category']],content)
